@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "zb.lib.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "DisableAdvancements",
+    "PlayerListEntries",
+    "TabNameMixin",
+    "VanillaMusicRegistryMixin",
+    "CommandPermissionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

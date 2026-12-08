@@ -1,0 +1,330 @@
+plugins {
+    id 'base'
+    id 'net.fabricmc.fabric-loom-remap' version '1.17.21' apply false
+}
+
+version = '0.2.0'
+
+subprojects {
+    apply plugin: 'net.fabricmc.fabric-loom-remap'
+    version = rootProject.version
+    repositories { mavenCentral() }
+
+    dependencies {
+        minecraft 'com.mojang:minecraft:1.21.8'
+        mappings 'net.fabricmc:yarn:1.21.8+build.1:v2'
+        modImplementation 'net.fabricmc:fabric-loader:0.19.5'
+        modImplementation 'net.fabricmc.fabric-api:fabric-api:0.136.1+1.21.8'
+        testImplementation 'org.junit.jupiter:junit-jupiter:5.14.0'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.14.0'
+    }
+
+    java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 21
+    }
+    tasks.withType(AbstractArchiveTask).configureEach {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+    }
+    processResources {
+        inputs.property('version', version)
+        filesMatching('fabric.mod.json') { expand(version: project.version) }
+    }
+    tasks.named('remapJar') { archiveFileName = "${project.name}.jar" }
+    test { useJUnitPlatform() }
+}
+
+ext.packSource = layout.projectDirectory.dir('../../Resourse Pack')
+
+tasks.register('resourcePack', Zip) {
+    from(packSource) { include 'pack.mcmeta', 'pack.png', 'assets/**' }
+    archiveFileName = 'zombies-resources-1.21.8.zip'
+    destinationDirectory = layout.buildDirectory.dir('resource-pack')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+def modules = [
+    'lib': [id: 'zombies_lib', pkg: 'zb/lib/', entrypoints: [main: ['zb.lib.ZombiesLib']], required: ['zb/lib/instance/InstanceCommand.class']],
+    'lobby': [id: 'zombies_lobby', pkg: 'zb/lobby/', entrypoints: [main: ['zb.lobby.LobbyMod']], required: ['zb/lobby/LobbyMod.class']],
+    'pl': [id: 'zombies_pl', pkg: 'zb/pl/', entrypoints: [main: ['zb.pl.Zombies']], required: [
+        'zb/pl/weapon/GunModule.class', 'zb/pl/PortalLabRuntime.class',
+        'zb_pl/lucky_prizes.json', 'zb_pl/lucky_pool.json', 'zb_pl/waves.json'
+    ]]
+]
+
+def productionJar = { String module ->
+    project(":zombies-${module}").tasks.named('remapJar').flatMap { it.archiveFile }
+}
+
+def sharedAttributeMods = [
+    [source: 'runtime/attributefix-fabric-1.21.8-21.8.2.jar', path: 'mods/attributefix-fabric-1.21.8-21.8.2.jar', id: 'attributefix', version: '21.8.2',
+     sha512: '0645782cd5dfef03819af51a690180129dc7f3b051529d7bbdc5454b28511a91b1a4f3f29d4c3943ba24d23600f01300beb300e754f4a4381999ca5cc0f90e46'],
+    [source: 'runtime/prickle-fabric-1.21.8-21.8.2.jar', path: 'mods/prickle-fabric-1.21.8-21.8.2.jar', id: 'prickle', version: '21.8.2',
+     sha512: 'df7480f6b47732ec15aaa47245140473f0cca004d86b42ae1780b526eb532c149bca25602b7d98a7cdfd8a89aca42d1168de2a7d519e37edb6e00875d36384cb']
+]
+
+def attributeFixConfigs = [
+    [source: 'runtime/config/attributefix/minecraft/max_health.json', target: 'config/attributefix/minecraft/max_health.json', attribute: 'max_health'],
+    [source: 'runtime/config/attributefix/minecraft/attack_damage.json', target: 'config/attributefix/minecraft/attack_damage.json', attribute: 'attack_damage']
+]
+
+tasks.register('verifySharedAttributeMods') {
+    inputs.files(sharedAttributeMods.collect { layout.projectDirectory.file(it.source) })
+    inputs.files(attributeFixConfigs.collect { layout.projectDirectory.file(it.source) })
+    doLast {
+        sharedAttributeMods.each { dependency ->
+            def file = layout.projectDirectory.file(dependency.source).asFile
+            if (!file.isFile()) throw new GradleException("Missing shared runtime mod ${dependency.path}")
+            def digest = java.security.MessageDigest.getInstance('SHA-512').digest(file.bytes).encodeHex().toString()
+            if (digest != dependency.sha512) throw new GradleException("SHA-512 mismatch for ${dependency.path}")
+            new java.util.zip.ZipFile(file).withCloseable { jar ->
+                def manifestEntry = jar.getEntry('fabric.mod.json')
+                if (manifestEntry == null) throw new GradleException("${dependency.path} has no Fabric metadata")
+                def metadata = jar.getInputStream(manifestEntry).withCloseable { new groovy.json.JsonSlurper().parse(it) }
+                if (metadata.id != dependency.id || metadata.version != dependency.version) {
+                    throw new GradleException("Unexpected mod identity/version in ${dependency.path}: ${metadata.id} ${metadata.version}")
+                }
+                if (dependency.id == 'attributefix' && metadata.depends.prickle != '>=21.8.1') {
+                    throw new GradleException('AttributeFix metadata no longer matches its Prickle runtime dependency')
+                }
+            }
+        }
+        attributeFixConfigs.each { config ->
+            def file = layout.projectDirectory.file(config.source).asFile
+            if (!file.isFile()) throw new GradleException("Missing AttributeFix configuration ${config.source}")
+            def values = new groovy.json.JsonSlurper().parse(file)
+            if (values.modify_range.value != true || (values.max.value as double) != 1_000_000d) {
+                throw new GradleException("${config.attribute} must be enabled with a 1,000,000 range")
+            }
+        }
+    }
+}
+
+tasks.register('verifyTranslations') {
+    def languages = ['zh_cn', 'en_us']
+    def namespaces = ['minecraft', 'custom']
+    def languageFiles = namespaces.collectMany { namespace ->
+        languages.collect { locale -> packSource.file("assets/${namespace}/lang/${locale}.json") }
+    }
+    def sourceFiles = modules.keySet().collectMany { module ->
+        project(":zombies-${module}").fileTree('src/main/java') { include '**/*.java' }.files
+    }
+    inputs.files(languageFiles)
+    inputs.files(sourceFiles)
+    doLast {
+        def parsed = namespaces.collectEntries { namespace ->
+            def locales = languages.collectEntries { locale ->
+                def file = packSource.file("assets/${namespace}/lang/${locale}.json").asFile
+                [(locale): new groovy.json.JsonSlurper().parse(file)]
+            }
+            [(namespace): locales]
+        }
+        def allKeys = [] as Set
+        namespaces.each { namespace ->
+            def chinese = parsed[namespace].zh_cn
+            def english = parsed[namespace].en_us
+            if (chinese.keySet() != english.keySet()) {
+                def missingEnglish = chinese.keySet() - english.keySet()
+                def missingChinese = english.keySet() - chinese.keySet()
+                throw new GradleException("${namespace} language key mismatch: zh-only=${missingEnglish}, en-only=${missingChinese}")
+            }
+            allKeys.addAll(chinese.keySet())
+        }
+        def countFormatArguments = { String value, String locale, String key ->
+            int count = 0
+            int index = 0
+            while (index < value.length()) {
+                if (value.charAt(index) != '%') { index++; continue }
+                if (index + 1 < value.length() && value.charAt(index + 1) == '%') {
+                    index += 2
+                    continue
+                }
+                int end = index + 1
+                while (end < value.length() && Character.isDigit(value.charAt(end))) end++
+                if (end > index + 1 && end + 1 < value.length() && value.charAt(end) == '$' && value.charAt(end + 1) == 's') {
+                    count++
+                    index = end + 2
+                } else if (end == index + 1 && end < value.length() && value.charAt(end) == 's') {
+                    count++
+                    index = end + 1
+                } else {
+                    throw new GradleException("Malformed translation placeholder in ${locale}:${key} at ${index}: ${value}")
+                }
+            }
+            count
+        }
+        // Chinese intentionally moves the shared Lightning Rod damage value between two adjacent lore lines.
+        def splitLoreKeys = ['zb.item.skill.lightningrod.lore.0', 'zb.item.skill.lightningrod.lore.1'] as Set
+        int placeholderPairs = 0
+        int placeholderArguments = 0
+        namespaces.each { namespace ->
+            def chinese = parsed[namespace].zh_cn
+            def english = parsed[namespace].en_us
+            chinese.keySet().each { key ->
+                if (!(chinese[key] instanceof String) || !(english[key] instanceof String)) return
+                int zhCount = countFormatArguments(chinese[key] as String, 'zh_cn', "${namespace}:${key}")
+                int enCount = countFormatArguments(english[key] as String, 'en_us', "${namespace}:${key}")
+                if (zhCount > 0 || enCount > 0) placeholderPairs++
+                placeholderArguments += zhCount
+                if (!(namespace == 'minecraft' && splitLoreKeys.contains(key)) && zhCount != enCount) {
+                    throw new GradleException("Translation placeholder arity mismatch for ${namespace}:${key}: zh=${zhCount}, en=${enCount}")
+                }
+            }
+            if (namespace == 'minecraft') {
+                int zhSplit = splitLoreKeys.sum { countFormatArguments(chinese[it] as String, 'zh_cn', it) } as int
+                int enSplit = splitLoreKeys.sum { countFormatArguments(english[it] as String, 'en_us', it) } as int
+                if (zhSplit != enSplit) throw new GradleException("Lightning Rod lore placeholder total mismatch: zh=${zhSplit}, en=${enSplit}")
+            }
+        }
+        def staticReferences = [] as Set
+        def dynamicPrefixes = [] as Set
+        def referencePattern = ~/Text\.translatable(?:WithFallback)?\s*\(\s*"([^"]+)"\s*([+])?/
+        sourceFiles.each { file ->
+            def matcher = referencePattern.matcher(file.getText('UTF-8'))
+            while (matcher.find()) {
+                String key = matcher.group(1)
+                if (!key.startsWith('zb.')) continue
+                if (matcher.group(2) == '+') dynamicPrefixes.add(key)
+                else staticReferences.add(key)
+            }
+        }
+        def missing = staticReferences - allKeys
+        if (!missing.isEmpty()) throw new GradleException("Static Java translation keys missing from both language namespaces: ${missing.sort()}")
+        def emptyPrefixes = dynamicPrefixes.findAll { prefix -> !allKeys.any { key -> key.startsWith(prefix) } }
+        if (!emptyPrefixes.isEmpty()) throw new GradleException("Dynamic Java translation prefixes have no resource keys: ${emptyPrefixes.sort()}")
+        println("Verified ${parsed.minecraft.zh_cn.size()} minecraft and ${parsed.custom.zh_cn.size()} custom bilingual keys; ${placeholderPairs} localized placeholder-key pairs (${placeholderArguments} zh_cn arguments); ${staticReferences.size()} static Java keys and ${dynamicPrefixes.size()} dynamic prefixes resolve.")
+    }
+}
+
+tasks.register('verifyRelease') {
+    modules.keySet().each { inputs.file(productionJar(it)) }
+    doLast {
+        modules.each { module, expected ->
+            new java.util.zip.ZipFile(productionJar(module).get().asFile).withCloseable { jar ->
+                def manifest = jar.getInputStream(jar.getEntry('fabric.mod.json')).withCloseable {
+                    new groovy.json.JsonSlurper().parse(it)
+                }
+                def stray = jar.entries().find { entry ->
+                    !entry.directory && entry.name.startsWith('zb/') && (!entry.name.startsWith(expected.pkg) ||
+                        entry.name.contains('/qa/') || entry.name.tokenize('/').last() ==~ /[^$]+Qa(?:\$.*)?\.class/)
+                }
+                if (manifest.id != expected.id || (manifest.entrypoints ?: [:]) != expected.entrypoints || stray != null) {
+                    throw new GradleException("Wrong production contents in zombies-${module}: ${stray}")
+                }
+                if (module == 'lib' && (manifest.depends.attributefix != '>=21.8.2' || manifest.depends.prickle != '>=21.8.2')) {
+                    throw new GradleException('zombies-lib must declare the shared AttributeFix and Prickle server runtime dependencies')
+                }
+                if (module != 'lib' && (manifest.depends.zombies_lib != "=${version}" || manifest.jars)) {
+                    throw new GradleException("zombies-${module} must use the separate support library")
+                }
+                expected.required.each { path ->
+                    if (jar.getEntry(path) == null) throw new GradleException("zombies-${module} is missing ${path}")
+                }
+            }
+        }
+    }
+}
+
+assemble.dependsOn tasks.named('resourcePack'), modules.keySet().collect { ":zombies-${it}:assemble" }
+check.dependsOn tasks.named('verifyRelease'), tasks.named('verifySharedAttributeMods'), tasks.named('verifyTranslations'), modules.keySet().collect { ":zombies-${it}:check" }
+
+def plServer = layout.projectDirectory.dir('../../Server/PL')
+def lobbyServer = layout.projectDirectory.dir('../../Server/Lobby')
+def pack = tasks.named('resourcePack').flatMap { it.archiveFile }
+
+tasks.register('deployLobby', Copy) {
+    group = 'distribution'
+    description = 'Updates the lobby server with zombies-lib, zombies-lobby and the client resource pack.'
+    dependsOn rootProject.tasks.named('build')
+    into lobbyServer
+    from([productionJar('lib'), productionJar('lobby')]) { into 'mods' }
+    from(sharedAttributeMods.collect { layout.projectDirectory.file(it.source) }) { into 'mods' }
+    from(attributeFixConfigs.collect { layout.projectDirectory.file(it.source) }) { into 'config/attributefix/minecraft' }
+    from(pack) { rename { 'resources.zip' } }
+    doLast { java.nio.file.Files.deleteIfExists(lobbyServer.file('mods/zb-lobby.jar').asFile.toPath()) }
+}
+
+tasks.register('deployPl', Copy) {
+    group = 'distribution'
+    description = 'Updates the room template with zombies-lib, zombies-pl and the client resource pack.'
+    dependsOn rootProject.tasks.named('build')
+    into plServer
+    from([productionJar('lib'), productionJar('pl')]) { into 'template/mods' }
+    from(sharedAttributeMods.collect { layout.projectDirectory.file(it.source) }) { into 'template/mods' }
+    from(attributeFixConfigs.collect { layout.projectDirectory.file(it.source) }) { into 'template/config/attributefix/minecraft' }
+    from(pack) { into 'template'; rename { 'resources.zip' } }
+    from(project(':zombies-lib').configurations.roomTools) {
+        into 'tools'
+        rename { 'sqlite-jdbc.jar' }
+    }
+    doLast {
+        ['Zombies.jar', 'Snow-Zombies-Lib.jar', 'zb-pl.jar'].each { name ->
+            java.nio.file.Files.deleteIfExists(plServer.file("template/mods/${name}").asFile.toPath())
+        }
+    }
+}
+
+def standaloneFiles = layout.projectDirectory.dir('pl/standalone')
+def standalonePolymer = standaloneFiles.file('mods/polymer-bundled-0.13.13+1.21.8.jar')
+def standaloneAutoHost = standaloneFiles.file('config/polymer/auto-host.json')
+def standalonePackConfig = standaloneFiles.file('config/polymer/resource-pack.json')
+
+tasks.register('verifyStandalonePackHosting') {
+    inputs.files(standalonePolymer, standaloneAutoHost, standalonePackConfig)
+    doLast {
+        def jar = standalonePolymer.asFile
+        if (!jar.isFile()) throw new GradleException("Missing standalone resource-pack host: ${jar.name}")
+        def digest = java.security.MessageDigest.getInstance('SHA-512').digest(jar.bytes).encodeHex().toString()
+        if (digest != 'e8e508e42a6a6cd3c6800c65f9dd6373d7d3903461b12d8b858169a43556561833cd59e052e33f90bf5d4983c565240a3cebd35da3fc22e4e3b989d396745595') {
+            throw new GradleException("SHA-512 mismatch for ${jar.name}")
+        }
+        def autoHost = new groovy.json.JsonSlurper().parse(standaloneAutoHost.asFile)
+        def resourcePacks = new groovy.json.JsonSlurper().parse(standalonePackConfig.asFile)
+        if (autoHost.enabled != true || autoHost.required != true || autoHost.type != 'polymer:same_port' ||
+                autoHost.settings.forced_address != '' || resourcePacks.include_zips != ['resources.zip']) {
+            throw new GradleException('Standalone PL must offer its bundled resources.zip on the game port')
+        }
+    }
+}
+
+tasks.register('packageStandalonePl', Zip) {
+    mustRunAfter tasks.named('deployPl')
+    group = 'distribution'
+    description = 'Packages one PL server with both required Zombies mods for direct Fabric startup.'
+    dependsOn rootProject.tasks.named('check'), modules.keySet().collect { ":zombies-${it}:assemble" },
+        tasks.named('resourcePack'), tasks.named('verifyStandalonePackHosting')
+    archiveFileName = 'PL-standalone.zip'
+    destinationDirectory = plServer
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+    def template = plServer.dir('template')
+    from(template) {
+        include 'eula.txt', 'world/level.dat', 'world/region/r.0.0.mca', 'mods/fabric-api-0.136.1+1.21.8.jar'
+    }
+    from(sharedAttributeMods.collect { layout.projectDirectory.file(it.source) }) { into 'mods' }
+    attributeFixConfigs.each { config ->
+        from(layout.projectDirectory.file(config.source)) { into config.target.substring(0, config.target.lastIndexOf('/')) }
+    }
+    from(template.file('fabric-server-launch.jar')) { rename { 'server.jar' } }
+    from(template.file('server.properties')) {
+        filteringCharset = 'UTF-8'
+        filter { String line ->
+            if (line.startsWith('motd=')) return 'motd=PL #1'
+            if (line.startsWith('server-ip=')) return 'server-ip='
+            if (line.startsWith('server-port=')) return 'server-port=25565'
+            if (line.startsWith('max-players=')) return 'max-players=2114'
+            return line
+        }
+    }
+    from([productionJar('lib'), productionJar('pl')]) { into 'mods' }
+    from(pack) { rename { 'resources.zip' } }
+    from(standalonePolymer) { into 'mods' }
+    from(standaloneFiles) {
+        include 'README.txt', 'start.cmd', 'zombies-standalone.txt', 'THIRD-PARTY.txt',
+            'config/polymer/auto-host.json', 'config/polymer/resource-pack.json'
+    }
+}

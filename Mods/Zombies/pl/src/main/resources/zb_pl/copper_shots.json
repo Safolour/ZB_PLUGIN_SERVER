@@ -1,0 +1,1243 @@
+[
+  {
+    "id": "coppergun",
+    "directions": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "sounds": [
+      {
+        "id": "entity.iron_golem.hurt",
+        "volume": 1.0,
+        "pitch": 1.5
+      }
+    ],
+    "cues": [
+      {
+        "beam": -1,
+        "step": -1,
+        "effect": "block",
+        "block": "copper_block",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": -1,
+        "step": -1,
+        "effect": "crit",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "exposedcoppergun",
+    "directions": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "sounds": [
+      {
+        "id": "entity.blaze.hurt",
+        "volume": 1.0,
+        "pitch": 0.8
+      }
+    ],
+    "cues": [
+      {
+        "beam": -1,
+        "step": -1,
+        "effect": "block",
+        "block": "exposed_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 2,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 4,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 18,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 24,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 28,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 30,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 34,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 40,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 44,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 56,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 10,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 22,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 26,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 38,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 42,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 52,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 54,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 58,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 60,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "weatheredcoppergun",
+    "directions": [
+      [
+        0.0625,
+        0.0625
+      ],
+      [
+        0.0625,
+        -0.0625
+      ],
+      [
+        -0.0625,
+        0.0625
+      ],
+      [
+        -0.0625,
+        -0.0625
+      ],
+      [
+        0.0,
+        0.03175
+      ],
+      [
+        0.0,
+        -0.03175
+      ],
+      [
+        0.0,
+        0.0625
+      ],
+      [
+        0.0,
+        -0.0625
+      ]
+    ],
+    "sounds": [
+      {
+        "id": "item.trident.hit_ground",
+        "volume": 1.0,
+        "pitch": 0.0
+      },
+      {
+        "id": "item.trident.hit_ground",
+        "volume": 1.0,
+        "pitch": 0.0
+      },
+      {
+        "id": "block.bell.use",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "cues": [
+      {
+        "beam": 0,
+        "step": 8,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 16,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 20,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 22,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 26,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 34,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 38,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 40,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 46,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 54,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 56,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 58,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 60,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 2,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 4,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 10,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 12,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 16,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 18,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 20,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 24,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 30,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 32,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 34,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 38,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 40,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 42,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 46,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 62,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 2,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 8,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 10,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 14,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 18,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 20,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 24,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 28,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 32,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 38,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 44,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 50,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 52,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 56,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 4,
+        "step": 8,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 20,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 28,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 30,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 32,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 34,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 36,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 42,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 46,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 48,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 50,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 10,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 12,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 14,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 20,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 22,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 24,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 36,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 46,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 50,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 52,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 56,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 26,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 28,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 30,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 34,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 44,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 48,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 58,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 62,
+        "effect": "block",
+        "block": "weathered_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 24,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 48,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 54,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 60,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 52,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 26,
+        "effect": "wax_on",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 32,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 0,
+        "step": 56,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 10,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 42,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 46,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 52,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 6,
+        "step": 56,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 20,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 2,
+        "step": 38,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 32,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 48,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 5,
+        "step": 62,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 26,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 1,
+        "step": 62,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 20,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": 3,
+        "step": 46,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.1,
+        "speed": 0.0,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "oxidizedcoppergun",
+    "directions": [
+      [
+        -0.0625,
+        0.0
+      ],
+      [
+        -0.0625,
+        0.0625
+      ],
+      [
+        -0.0625,
+        -0.0625
+      ],
+      [
+        0.0,
+        -0.0625
+      ],
+      [
+        0.0,
+        -0.03175
+      ],
+      [
+        0.0,
+        0.03175
+      ],
+      [
+        0.0,
+        0.0625
+      ],
+      [
+        0.0625,
+        0.0
+      ],
+      [
+        0.0625,
+        0.0625
+      ],
+      [
+        0.0625,
+        -0.0625
+      ]
+    ],
+    "sounds": [
+      {
+        "id": "item.trident.thunder",
+        "volume": 1.5,
+        "pitch": 0.0
+      },
+      {
+        "id": "entity.lightning_bolt.thunder",
+        "volume": 1.5,
+        "pitch": 0.0
+      },
+      {
+        "id": "entity.horse.gallop",
+        "volume": 1.0,
+        "pitch": 0.0
+      },
+      {
+        "id": "entity.generic.explode",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "cues": [
+      {
+        "beam": -1,
+        "step": -1,
+        "effect": "block",
+        "block": "oxidized_copper",
+        "spread": 0.0,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": -1,
+        "step": -1,
+        "effect": "scrape",
+        "block": null,
+        "spread": 0.2,
+        "speed": 0.0,
+        "count": 1
+      },
+      {
+        "beam": -1,
+        "step": -1,
+        "effect": "large_smoke",
+        "block": null,
+        "spread": 0.2,
+        "speed": 0.1,
+        "count": 1
+      }
+    ]
+  }
+]

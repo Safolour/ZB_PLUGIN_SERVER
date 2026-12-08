@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "package": "zb.pl.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MarkerArmorStand",
+    "DisplayTransform",
+    "DisplayItem",
+    "PlayerTeleportState",
+    "MobHealthMixin",
+    "StatusEffectDuration",
+    "InteractionBounds",
+    "DisplayBlock",
+    "CreeperCharge",
+    "DisplayText",
+    "EntityVisualFire",
+    "FallingVisualBlock",
+    "CosmeticLightningMixin",
+    "JoinNoticeMixin",
+    "HandSwingMixin",
+    "CustomClickMixin",
+    "PlayerHealthMixin",
+    "InventoryLockMixin",
+    "CheatPermissionsMixin",
+    "CheatPermissionStatusMixin",
+    "DownedCameraMixin",
+    "DownedSpectatorTeleportMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

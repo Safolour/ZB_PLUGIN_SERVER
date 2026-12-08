@@ -1,0 +1,142 @@
+[
+  {
+    "id": "puncher",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "zapper",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "rainbowrifle",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "golddigger",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "doubleshotgun",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "lightningrod",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "heal",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "soaker",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "blueprint",
+    "round": 1,
+    "season": null
+  },
+  {
+    "id": "snowballcannon",
+    "round": 21,
+    "season": null
+  },
+  {
+    "id": "flamethrower",
+    "round": 21,
+    "season": null
+  },
+  {
+    "id": "gyrokineticwand",
+    "round": 21,
+    "season": null
+  },
+  {
+    "id": "airgun",
+    "round": 21,
+    "season": null
+  },
+  {
+    "id": "musicgun",
+    "round": 31,
+    "season": null
+  },
+  {
+    "id": "ashesflamethrower",
+    "round": 31,
+    "season": null
+  },
+  {
+    "id": "lament",
+    "round": 31,
+    "season": null
+  },
+  {
+    "id": "rainbowshotgun",
+    "round": 31,
+    "season": null
+  },
+  {
+    "id": "aurora",
+    "round": 31,
+    "season": null
+  },
+  {
+    "id": "rainbowrocketlauncher",
+    "round": 40,
+    "season": null
+  },
+  {
+    "id": "coppergun",
+    "round": 40,
+    "season": null
+  },
+  {
+    "id": "resonance",
+    "round": 40,
+    "season": null
+  },
+  {
+    "id": "parallax",
+    "round": 40,
+    "season": null
+  },
+  {
+    "id": "echo",
+    "round": 40,
+    "season": null
+  },
+  {
+    "id": "rainbowsniper",
+    "round": 41,
+    "season": null
+  },
+  {
+    "id": "season_spring",
+    "round": 1,
+    "season": "spring"
+  },
+  {
+    "id": "season_summer",
+    "round": 1,
+    "season": "summer"
+  },
+  {
+    "id": "season_autumn",
+    "round": 1,
+    "season": "autumn"
+  },
+  {
+    "id": "season_winter",
+    "round": 1,
+    "season": "winter"
+  }
+]

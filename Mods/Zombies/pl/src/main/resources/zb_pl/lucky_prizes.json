@@ -1,0 +1,170 @@
+[
+  {
+    "id": "puncher",
+    "item": "diamond_axe",
+    "model": "diamond_axe",
+    "type": "melee"
+  },
+  {
+    "id": "zapper",
+    "item": "diamond_pickaxe",
+    "model": "diamond_pickaxe",
+    "type": "gun"
+  },
+  {
+    "id": "rainbowrifle",
+    "item": "golden_shovel",
+    "model": "golden_shovel",
+    "type": "gun"
+  },
+  {
+    "id": "golddigger",
+    "item": "golden_pickaxe",
+    "model": "golden_pickaxe",
+    "type": "gun"
+  },
+  {
+    "id": "doubleshotgun",
+    "item": "flint_and_steel",
+    "model": "flint_and_steel",
+    "type": "gun"
+  },
+  {
+    "id": "lightningrod",
+    "item": "blaze_rod",
+    "model": "blaze_rod",
+    "type": "skill"
+  },
+  {
+    "id": "heal",
+    "item": "golden_apple",
+    "model": "golden_apple",
+    "type": "skill"
+  },
+  {
+    "id": "soaker",
+    "item": "diamond_hoe",
+    "model": "diamond_hoe",
+    "type": "gun"
+  },
+  {
+    "id": "blueprint",
+    "item": "diamond_pickaxe",
+    "model": "diamond_pickaxe",
+    "type": "gun"
+  },
+  {
+    "id": "snowballcannon",
+    "item": "diamond_shovel",
+    "model": "diamond_shovel",
+    "type": "gun"
+  },
+  {
+    "id": "flamethrower",
+    "item": "golden_hoe",
+    "model": "golden_hoe",
+    "type": "gun"
+  },
+  {
+    "id": "gyrokineticwand",
+    "item": "blaze_rod",
+    "model": "blaze_rod",
+    "type": "skill"
+  },
+  {
+    "id": "airgun",
+    "item": "breeze_rod",
+    "model": "breeze_rod",
+    "type": "gun"
+  },
+  {
+    "id": "musicgun",
+    "item": "carrot_on_a_stick",
+    "model": "custom:tools/emerald_hoe",
+    "type": "gun"
+  },
+  {
+    "id": "ashesflamethrower",
+    "item": "netherite_hoe",
+    "model": "netherite_hoe",
+    "type": "gun"
+  },
+  {
+    "id": "lament",
+    "item": "diamond_shovel",
+    "model": "diamond_shovel",
+    "type": "gun"
+  },
+  {
+    "id": "rainbowshotgun",
+    "item": "carrot_on_a_stick",
+    "model": "iron_shovel",
+    "type": "gun"
+  },
+  {
+    "id": "aurora",
+    "item": "carrot_on_a_stick",
+    "model": "diamond_shovel",
+    "type": "gun"
+  },
+  {
+    "id": "rainbowrocketlauncher",
+    "item": "carrot_on_a_stick",
+    "model": "stone_shovel",
+    "type": "gun"
+  },
+  {
+    "id": "coppergun",
+    "item": "carrot_on_a_stick",
+    "model": "custom:tools/copper_hoe",
+    "type": "gun"
+  },
+  {
+    "id": "resonance",
+    "item": "carrot_on_a_stick",
+    "model": "custom:tools/lapis_pickaxe",
+    "type": "gun"
+  },
+  {
+    "id": "parallax",
+    "item": "carrot_on_a_stick",
+    "model": "diamond_horse_armor",
+    "type": "gun"
+  },
+  {
+    "id": "echo",
+    "item": "echo_shard",
+    "model": "echo_shard",
+    "type": "skill"
+  },
+  {
+    "id": "rainbowsniper",
+    "item": "carrot_on_a_stick",
+    "model": "wooden_shovel",
+    "type": "gun"
+  },
+  {
+    "id": "season_spring",
+    "item": "carrot_on_a_stick",
+    "model": "netherite_pickaxe",
+    "type": "gun"
+  },
+  {
+    "id": "season_summer",
+    "item": "carrot_on_a_stick",
+    "model": "golden_pickaxe",
+    "type": "gun"
+  },
+  {
+    "id": "season_autumn",
+    "item": "carrot_on_a_stick",
+    "model": "netherite_pickaxe",
+    "type": "gun"
+  },
+  {
+    "id": "season_winter",
+    "item": "carrot_on_a_stick",
+    "model": "iron_pickaxe",
+    "type": "gun"
+  }
+]

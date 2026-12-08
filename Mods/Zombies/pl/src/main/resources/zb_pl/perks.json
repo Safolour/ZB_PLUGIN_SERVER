@@ -1,0 +1,1389 @@
+{
+  "perks": [
+    {
+      "id": "fast_revive",
+      "prices": [
+        500
+      ],
+      "menuItem": "cookie",
+      "heldItem": "cookie",
+      "model": "cookie",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.fast_revive",
+      "heldName": "zb.item.perk.fast_revive.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.fast_revive.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.fast_revive.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "quick_fire",
+      "prices": [
+        1000
+      ],
+      "menuItem": "redstone",
+      "heldItem": "redstone",
+      "model": "redstone",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.quick_fire",
+      "heldName": "zb.item.perk.quick_fire.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.quick_fire.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.quick_fire.lore1",
+            "color": "green",
+            "italic": false
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.quick_fire.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.quick_fire.lore1",
+            "color": "green",
+            "italic": false
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "speed",
+      "prices": [
+        500
+      ],
+      "menuItem": "sugar",
+      "heldItem": "carrot_on_a_stick",
+      "model": "sugar",
+      "tint": null,
+      "maxStack": 3,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.speed",
+      "heldName": "zb.item.perk.speed.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.speed.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.speed.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.speed.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "extra_health",
+      "prices": [
+        500,
+        1000,
+        2000,
+        5000,
+        10000,
+        20000,
+        50000,
+        100000,
+        100000,
+        100000
+      ],
+      "menuItem": "gold_nugget",
+      "heldItem": "gold_nugget",
+      "model": "gold_nugget",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.extra_health",
+      "heldName": "zb.item.perk.extra_health.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.extra_health.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.extra_health.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.extra_health.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.extra_health.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "gold_thrower",
+      "prices": [
+        500
+      ],
+      "menuItem": "sunflower",
+      "heldItem": "sunflower",
+      "model": "sunflower",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.gold_thrower",
+      "heldName": "zb.item.perk.gold_thrower.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.gold_thrower.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.gold_thrower.lore1"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.gold_thrower.lore2"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.gold_thrower.lore3"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.gold_thrower.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.gold_thrower.lore1"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.gold_thrower.lore2"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.gold_thrower.lore3"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "double_bullet",
+      "prices": [
+        1500
+      ],
+      "menuItem": "flint",
+      "heldItem": "flint",
+      "model": "flint",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.double_bullet",
+      "heldName": "zb.item.perk.double_bullet.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.double_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.double_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fast_regeneration",
+      "prices": [
+        1500
+      ],
+      "menuItem": "glowstone_dust",
+      "heldItem": "glowstone_dust",
+      "model": "glowstone_dust",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.fast_regeneration",
+      "heldName": "zb.item.perk.fast_regeneration.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.fast_regeneration.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.fast_regeneration.lore1",
+            "with": [
+              {
+                "translate": "zb.item.skill.heal.name"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.fast_regeneration.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.fast_regeneration.lore1",
+            "with": [
+              {
+                "translate": "zb.item.skill.heal.name"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "gravity_bullet",
+      "prices": [
+        5000
+      ],
+      "menuItem": "ink_sac",
+      "heldItem": "ink_sac",
+      "model": "ink_sac",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.gravity_bullet",
+      "heldName": "zb.item.perk.gravity_bullet.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.gravity_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.gravity_bullet.lore1",
+            "with": [
+              {
+                "translate": "zb.item.skill.gyrokineticwand.name"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.gravity_bullet.lore2"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.gravity_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.gravity_bullet.lore1",
+            "with": [
+              {
+                "translate": "zb.item.skill.gyrokineticwand.name"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.gravity_bullet.lore2"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "frozen_bullet",
+      "prices": [
+        1000
+      ],
+      "menuItem": "ghast_tear",
+      "heldItem": "ghast_tear",
+      "model": "ghast_tear",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.frozen_bullet",
+      "heldName": "zb.item.perk.frozen_bullet.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.frozen_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.frozen_bullet.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.frozen_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.frozen_bullet.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "flame_bullet",
+      "prices": [
+        500
+      ],
+      "menuItem": "blaze_powder",
+      "heldItem": "blaze_powder",
+      "model": "blaze_powder",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.flame_bullet",
+      "heldName": "zb.item.perk.flame_bullet.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.flame_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.flame_bullet.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.flame_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.flame_bullet.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ashes_bullet",
+      "prices": [
+        7500
+      ],
+      "menuItem": "gunpowder",
+      "heldItem": "carrot_on_a_stick",
+      "model": "gunpowder",
+      "tint": null,
+      "maxStack": 99,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.ashes_bullet",
+      "heldName": "zb.item.perk.ashes_bullet.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.ashes_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.ashes_bullet.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.ashes_bullet.lore2"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.ashes_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.ashes_bullet.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.ashes_bullet.lore3"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.ashes_bullet.lore2"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "neutralization_bullet",
+      "prices": [
+        7500
+      ],
+      "menuItem": "heart_of_the_sea",
+      "heldItem": "heart_of_the_sea",
+      "model": "heart_of_the_sea",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.neutralization_bullet",
+      "heldName": "zb.item.perk.neutralization_bullet.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.neutralization_bullet.lore0",
+            "with": [
+              {
+                "translate": "zb.item.gun.flamethrower.name"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.neutralization_bullet.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.neutralization_bullet.lore2"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.neutralization_bullet.lore0",
+            "with": [
+              {
+                "translate": "zb.item.gun.flamethrower.name"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.neutralization_bullet.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.neutralization_bullet.lore2"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "lightning_bullet",
+      "prices": [
+        7500
+      ],
+      "menuItem": "beacon",
+      "heldItem": "beacon",
+      "model": "beacon",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.lightning_bullet",
+      "heldName": "zb.item.perk.lightning_bullet.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.lightning_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lightning_bullet.lore1",
+            "with": [
+              {
+                "translate": "zb.item.skill.lightningrod.name"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.lightning_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lightning_bullet.lore1",
+            "with": [
+              {
+                "translate": "zb.item.skill.lightningrod.name"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "selfexplosion",
+      "prices": [
+        1000
+      ],
+      "menuItem": "tnt",
+      "heldItem": "tnt",
+      "model": "tnt",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.selfexplosion",
+      "heldName": "zb.item.perk.selfexplosion.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.selfexplosion.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.selfexplosion.lore1",
+            "color": "green",
+            "italic": false
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.selfexplosion.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.selfexplosion.lore1",
+            "color": "green",
+            "italic": false
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "no_knockback",
+      "prices": [
+        750
+      ],
+      "menuItem": "player_head",
+      "heldItem": "player_head",
+      "model": "player_head",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTZhZDIwZmMyZDU3OWJlMjUwZDNkYjY1OWM4MzJkYTJiNDc4YTczYTY5OGI3ZWExMGQxOGM5MTYyZTRkOWI1In19fQ==",
+      "heldSkin": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTZhZDIwZmMyZDU3OWJlMjUwZDNkYjY1OWM4MzJkYTJiNDc4YTczYTY5OGI3ZWExMGQxOGM5MTYyZTRkOWI1In19fQ==",
+      "menuName": "zb.shop.item.no_knockback",
+      "heldName": "zb.item.perk.no_knockback.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.no_knockback.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.no_knockback.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.no_knockback.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.no_knockback.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "absorptionconversion",
+      "prices": [
+        1500
+      ],
+      "menuItem": "dragon_breath",
+      "heldItem": "carrot_on_a_stick",
+      "model": "potion",
+      "tint": 16711680,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.absorptionconversion",
+      "heldName": "zb.item.perk.absorptionconversion.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.absorptionconversion.lore0"
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.absorptionconversion.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.absorptionconversion.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.absorptionconversion.lore2"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "magnetic_bullet",
+      "prices": [
+        1500
+      ],
+      "menuItem": "lodestone",
+      "heldItem": "lodestone",
+      "model": "lodestone",
+      "tint": null,
+      "maxStack": null,
+      "menuSkin": null,
+      "heldSkin": null,
+      "menuName": "zb.shop.item.magnetic_bullet",
+      "heldName": "zb.item.perk.magnetic_bullet.1",
+      "menuLore": [
+        [
+          {
+            "translate": "zb.shop.item.magnetic_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.shop.item.lore1"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ]
+      ],
+      "heldLore": [
+        [
+          {
+            "translate": "zb.item.perk.magnetic_bullet.lore0"
+          }
+        ],
+        [
+          {
+            "text": ""
+          }
+        ],
+        [
+          {
+            "translate": "zb.item.perk.lore0"
+          }
+        ]
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "10": "fast_revive",
+      "11": "quick_fire",
+      "12": "speed",
+      "14": "extra_health",
+      "15": "gold_thrower",
+      "16": "double_bullet"
+    },
+    {
+      "2": "fast_revive",
+      "3": "quick_fire",
+      "4": "speed",
+      "11": "fast_regeneration",
+      "12": "gravity_bullet",
+      "13": "frozen_bullet",
+      "20": "extra_health",
+      "21": "gold_thrower",
+      "22": "double_bullet",
+      "15": "flame_bullet"
+    },
+    {
+      "2": "fast_revive",
+      "3": "quick_fire",
+      "4": "speed",
+      "11": "fast_regeneration",
+      "12": "gravity_bullet",
+      "13": "frozen_bullet",
+      "20": "extra_health",
+      "21": "gold_thrower",
+      "22": "double_bullet",
+      "15": "ashes_bullet"
+    },
+    {
+      "2": "fast_revive",
+      "3": "quick_fire",
+      "4": "speed",
+      "11": "fast_regeneration",
+      "12": "gravity_bullet",
+      "13": "frozen_bullet",
+      "20": "extra_health",
+      "21": "gold_thrower",
+      "22": "double_bullet",
+      "15": "neutralization_bullet"
+    },
+    {
+      "1": "fast_revive",
+      "2": "quick_fire",
+      "3": "speed",
+      "5": "extra_health",
+      "6": "gold_thrower",
+      "7": "double_bullet",
+      "11": "fast_regeneration",
+      "12": "gravity_bullet",
+      "13": "frozen_bullet",
+      "15": "lightning_bullet",
+      "20": "selfexplosion",
+      "21": "no_knockback",
+      "23": "absorptionconversion",
+      "24": "magnetic_bullet"
+    }
+  ],
+  "decoration": [
+    {
+      "x": 311.75,
+      "y": 93.8,
+      "z": 145.5,
+      "skin": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTJiMzViZGE1ZWJkZjEzNWY0ZTcxY2U0OTcyNmZiZWM1NzM5ZjBhZGVkZjAxYzUxOWUyYWVhN2Y1MTk1MWVhMiJ9fX0="
+    },
+    {
+      "x": 311.75,
+      "y": 93.8,
+      "z": 146.5,
+      "skin": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTk0ODU2NjNlNjUyNjRhM2RjMzA0NzJlNmE2OTMxNDQ2YmVkMzJjMmU4OTk5MDVmYWNmMThiMjkxOTY4OWMxIn19fQ=="
+    },
+    {
+      "x": 311.75,
+      "y": 94.8,
+      "z": 145.5,
+      "skin": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmVkODcwNDYxMGFlYzI5ZmVmOTc5ZWM3ZmNmNTEzZTE3YTczN2U1MWE2MWIyYjI2ZDc0YTVmZGM1ZGE3OSJ9fX0="
+    },
+    {
+      "x": 311.75,
+      "y": 94.8,
+      "z": 146.5,
+      "skin": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE5Zjk0OGQxNzcxOGFkYWNlNWRkNmUwNTBjNTg2MjI5NjUzZmVmNjQ1ZDcxMTNhYjk0ZDE3YjYzOWNjNDY2In19fQ=="
+    },
+    {
+      "x": 311.75,
+      "y": 95.8,
+      "z": 145.5,
+      "skin": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzg5NTdkNTAyM2M5MzdjNGM0MWFhMjQxMmQ0MzQxMGJkYTIzY2Y3OWE5ZjZhYjM2Yjc2ZmVmMmQ3YzQyOSJ9fX0="
+    },
+    {
+      "x": 311.75,
+      "y": 95.8,
+      "z": 146.5,
+      "skin": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmQ1MmU4ODNjNjQzNmNhN2U3NjRiZGE0YjU4YWZhNTNkYTZhNjQ5MDMwZjY2Mzk1M2RjZTlmZDYzMTVmOWZlYSJ9fX0="
+    }
+  ]
+}

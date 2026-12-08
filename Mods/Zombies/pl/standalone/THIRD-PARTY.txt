@@ -1,0 +1,7 @@
+Polymer 0.13.13+1.21.8, by Patbox and contributors (LGPL-3.0-only).
+Unmodified Fabric distribution used for standalone server resource-pack hosting.
+Binary: https://modrinth.com/mod/polymer/version/Low85MxT
+Corresponding source and license: https://github.com/Patbox/polymer/tree/0.13.13+1.21.8
+Source archive: https://github.com/Patbox/polymer/archive/refs/tags/0.13.13%2B1.21.8.zip
+SHA-512: e8e508e42a6a6cd3c6800c65f9dd6373d7d3903461b12d8b858169a43556561833cd59e052e33f90bf5d4983c565240a3cebd35da3fc22e4e3b989d396745595
+Players do not install this server dependency.

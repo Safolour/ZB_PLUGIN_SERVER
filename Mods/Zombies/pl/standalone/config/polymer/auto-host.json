@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "required": true,
+  "type": "polymer:same_port",
+  "settings": {
+    "forced_address": ""
+  },
+  "message": "请加载 PL 资源包，以显示地图模型、音乐和游戏文字。",
+  "resource_pack_status_dialog": false
+}

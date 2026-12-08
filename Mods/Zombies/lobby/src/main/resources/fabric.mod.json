@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "zombies_lobby",
+  "version": "${version}",
+  "name": "Zombies Lobby",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "zb.lobby.LobbyMod"
+    ]
+  },
+  "mixins": [
+    "zb-lobby.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.136.1+1.21.8",
+    "minecraft": "1.21.8",
+    "java": ">=21",
+    "zombies_lib": "=${version}"
+  }
+}

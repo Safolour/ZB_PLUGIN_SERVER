@@ -1,0 +1,17 @@
+{
+  "modify_range": {
+    "//": "Allow this attribute to exceed the vanilla range.",
+    "//default": false,
+    "value": true
+  },
+  "min": {
+    "//": "The lowest possible value for the attribute.",
+    "//default": 0.0,
+    "value": 0.0
+  },
+  "max": {
+    "//": "The highest allowed attack-damage attribute.",
+    "//default": 2048.0,
+    "value": 1000000.0
+  }
+}

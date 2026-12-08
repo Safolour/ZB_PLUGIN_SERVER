@@ -1,0 +1,39 @@
+{
+	"providers": [
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/colors/red.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF000"]
+		},
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/colors/gold.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF001"]
+		},
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/colors/yellow.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF002"]
+		},
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/colors/green.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF003"]
+		},
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/colors/blue.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF004"]
+		}
+	]
+}

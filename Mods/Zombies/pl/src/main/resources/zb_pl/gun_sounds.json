@@ -1,0 +1,1267 @@
+[
+  {
+    "id": "practicegun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.iron_golem.hurt",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatepracticegun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.iron_golem.hurt",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.iron_golem.hurt",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "pistol",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.iron_golem.hurt",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatepistol",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.iron_golem.hurt",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.iron_golem.hurt",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "rifle",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimaterifle",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "shotgun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateshotgun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "magnum",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatemagnum",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "machinegun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "ultimatemachinegun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "soulflamethrower",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.fire.ambient",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 1.25
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatesoulflamethrower",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.fire.ambient",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 1.25
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "sniper",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatesniper",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "rocketlauncher",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimaterocketlauncher",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "eldergun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateeldergun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "zapper",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "item.flintandsteel.use",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatezapper",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "item.flintandsteel.use",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "rainbowrifle",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowrifle",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowrifleii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowrifleiii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "golddigger",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.metal.break",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimategolddigger",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.metal.break",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimategolddiggerii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.metal.break",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimategolddiggeriii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.metal.break",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimategolddiggeriv",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.metal.break",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimategolddiggerv",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.metal.break",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "doubleshotgun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatedoubleshotgun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatedoubleshotgunii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatedoubleshotguniii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "soaker",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.slime.attack",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.25
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatesoaker",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.slime.attack",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.25
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "flamethrower",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.fire.ambient",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.25
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateflamethrower",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.fire.ambient",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.25
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "airgun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateairgun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.large_blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "musicgun",
+    "primary": [
+      {
+        "roll": 1,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      {
+        "roll": 2,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.25
+      },
+      {
+        "roll": 3,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.5
+      },
+      {
+        "roll": 4,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.75
+      },
+      {
+        "roll": 5,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatemusicgun",
+    "primary": [
+      {
+        "roll": 1,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      {
+        "roll": 2,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.25
+      },
+      {
+        "roll": 3,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.5
+      },
+      {
+        "roll": 4,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.75
+      },
+      {
+        "roll": 5,
+        "sound": "block.note_block.flute",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "rainbowshotgun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowshotgun",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowshotgunii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowshotguniii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.generic.explode",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "rainbowsniper",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowsniper",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowsniperii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowsniperiii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast_far",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ]
+  },
+  {
+    "id": "lament",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.splash_potion.throw",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.5
+      },
+      {
+        "roll": 0,
+        "sound": "block.end_portal_frame.fill",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.splash_potion.throw",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.5
+      },
+      {
+        "roll": 0,
+        "sound": "block.end_portal_frame.fill",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "ultimatelament",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.splash_potion.throw",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.5
+      },
+      {
+        "roll": 0,
+        "sound": "block.end_portal_frame.fill",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.splash_potion.throw",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.5
+      },
+      {
+        "roll": 0,
+        "sound": "block.end_portal_frame.fill",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 2.0
+      }
+    ]
+  },
+  {
+    "id": "season_spring",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.cherry_leaves.break",
+        "channel": "player",
+        "volume": 0.5,
+        "pitch": 1.6
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateseason_spring",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.cherry_leaves.break",
+        "channel": "player",
+        "volume": 0.5,
+        "pitch": 1.6
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "season_summer",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.fire.ambient",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateseason_summer",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.fire.ambient",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "season_autumn",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.gravel.break",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateseason_autumn",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.gravel.break",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "season_winter",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.7
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateseason_winter",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.7
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "snowballcannon",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.zombie.infect",
+        "channel": "ambient",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimatesnowballcannon",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.zombie.infect",
+        "channel": "ambient",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "rainbowrocketlauncher",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowrocketlauncher",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowrocketlauncherii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ultimaterainbowrocketlauncheriii",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ]
+  },
+  {
+    "id": "ashesflamethrower",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.fire.extinguish",
+        "channel": "record",
+        "volume": 1.5,
+        "pitch": 1.8
+      },
+      {
+        "roll": 0,
+        "sound": "entity.cat.hiss",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateashesflamethrower",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.fire.extinguish",
+        "channel": "record",
+        "volume": 1.5,
+        "pitch": 1.8
+      },
+      {
+        "roll": 0,
+        "sound": "entity.cat.hiss",
+        "channel": "record",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "aurora",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast",
+        "channel": "player",
+        "volume": 2.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "ultimateaurora",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.firework_rocket.blast",
+        "channel": "player",
+        "volume": 2.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "resonance",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.snowball.throw",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 0.0
+      }
+    ],
+    "burst": []
+  },
+  {
+    "id": "function",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "entity.bee.sting",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 1.5
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "entity.bee.sting",
+        "channel": "player",
+        "volume": 1.0,
+        "pitch": 1.5
+      }
+    ]
+  },
+  {
+    "id": "paradox",
+    "primary": [
+      {
+        "roll": 0,
+        "sound": "block.sculk_shrieker.shriek",
+        "channel": "player",
+        "volume": 2,
+        "pitch": 1.5
+      }
+    ],
+    "burst": [
+      {
+        "roll": 0,
+        "sound": "block.sculk_shrieker.shriek",
+        "channel": "player",
+        "volume": 2,
+        "pitch": 1.5
+      }
+    ]
+  }
+]

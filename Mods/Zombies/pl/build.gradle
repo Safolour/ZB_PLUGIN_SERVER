@@ -1,0 +1,13 @@
+dependencies {
+    implementation project(path: ':zombies-lib', configuration: 'namedElements')
+    testRuntimeOnly 'org.xerial:sqlite-jdbc:3.51.3.0'
+}
+
+test {
+    def transitionFiles = rootProject.packSource.dir('assets/minecraft')
+    inputs.files(
+        transitionFiles.file('font/screen/transition.json'),
+        transitionFiles.file('textures/font/screen/transition/marker.png')
+    ).withPathSensitivity(PathSensitivity.RELATIVE)
+    systemProperty 'pl.resourceAssets', transitionFiles.asFile.absolutePath
+}

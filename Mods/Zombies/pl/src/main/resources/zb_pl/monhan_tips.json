@@ -1,0 +1,725 @@
+{
+  "tips": [
+    {
+      "key": "tips.all.0",
+      "arguments": [
+        "tips.all.args.0"
+      ]
+    },
+    {
+      "key": "tips.all.1",
+      "arguments": [
+        "tips.all.args.1"
+      ]
+    },
+    {
+      "key": "tips.all.2",
+      "arguments": [
+        "tips.all.args.2",
+        "tips.all.args.3",
+        "tips.all.args.1"
+      ]
+    },
+    {
+      "key": "tips.all.3",
+      "arguments": [
+        "tips.all.args.4"
+      ]
+    },
+    {
+      "key": "tips.all.4",
+      "arguments": []
+    },
+    {
+      "key": "tips.all.5",
+      "arguments": []
+    },
+    {
+      "key": "tips.all.6",
+      "arguments": []
+    },
+    {
+      "key": "tips.all.7",
+      "arguments": []
+    },
+    {
+      "key": "tips.all.8",
+      "arguments": []
+    },
+    {
+      "key": "tips.all.9",
+      "arguments": []
+    },
+    {
+      "key": "tips.all.10",
+      "arguments": []
+    },
+    {
+      "key": "tips.all.11",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.0",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.1",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.2",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.3",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.4",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.5",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.6",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.7",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.8",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.9",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.10",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.11",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.12",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.13",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.14",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.15",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.16",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.17",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.18",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.19",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.20",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.21",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.22",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.23",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.24",
+      "arguments": []
+    },
+    {
+      "key": "tips.pl.25",
+      "arguments": []
+    }
+  ],
+  "enemies": [
+    {
+      "index": 10,
+      "name": "datapackhelperplus",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.datapackhelperplus.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.datapackhelperplus.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.datapackhelperplus.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.datapackhelperplus.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.datapackhelperplus.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.datapackhelperplus.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.datapackhelperplus.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.datapackhelperplus.skill2.lore"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "ultimatechaoszombie",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill2.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill3.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill3.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill4.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill4.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill5.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill5.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill6.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill6.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill7.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill7.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill8.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ultimatechaoszombie.skill8.lore"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "name": "dropship",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.dropship.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.dropship.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.dropship.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.dropship.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.dropship.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.dropship.skill1.lore"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "name": "omegagma",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.omegagma.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.omegagma.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.omegagma.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.omegagma.blast_lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.omegagma.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.omegagma.gaze_lore"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "name": "guardian",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill2.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill3.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill3.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill4.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill4.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill5.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill5.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill6.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill6.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill7.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill7.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill8.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill8.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill9.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill9.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill10.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill10.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill11.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill11.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill12.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill12.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill13.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill13.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill14.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill14.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill15.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill15.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill16.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill16.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.guardian.skill17.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.guardian.skill17.lore"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "name": "firelord",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill2.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill3.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill3.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill4.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill4.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill5.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill5.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill6.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill6.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill7.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill7.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill8.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill8.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.firelord.skill9.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.firelord.skill9.lore"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "name": "neutralizationghast",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.skill2.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.skill3.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.neutralizationghast.skill3.lore"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "ashesindex",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.ashesindex.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.ashesindex.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ashesindex.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ashesindex.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ashesindex.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ashesindex.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.ashesindex.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.ashesindex.skill2.lore"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "name": "spiritorder",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.spiritorder.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.spiritorder.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.spiritorder.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.spiritorder.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.spiritorder.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.spiritorder.skill1.lore"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "name": "nuclearcreeper",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.nuclearcreeper.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.nuclearcreeper.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.nuclearcreeper.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.nuclearcreeper.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.nuclearcreeper.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.nuclearcreeper.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.nuclearcreeper.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.nuclearcreeper.skill2.lore"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "name": "creationorigin",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill2.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill3.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill3.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill4.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill4.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill5.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill5.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill6.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill6.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill7.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill7.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill8.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill8.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill9.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill9.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill10.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationorigin.skill10.lore"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "creationtitan",
+      "rows": [
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationtitan.name",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.tab",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationtitan.lore",
+          "hover": null
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill0.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill0.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill1.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill1.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill2.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill2.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill3.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill3.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill4.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill4.lore"
+        },
+        {
+          "wrapper": "zb.dialog.monhan.9",
+          "key": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill5.name",
+          "hover": "zb.dialog.monhan.text.tips.enemy.creationtitan.skill5.lore"
+        }
+      ]
+    }
+  ]
+}

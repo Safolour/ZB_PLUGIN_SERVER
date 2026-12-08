@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "zombies_pl",
+  "version": "${version}",
+  "name": "Zombies PL",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "zb.pl.Zombies"
+    ]
+  },
+  "mixins": [
+    "zombies.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.136.1+1.21.8",
+    "minecraft": "1.21.8",
+    "java": ">=21",
+    "zombies_lib": "=${version}"
+  }
+}

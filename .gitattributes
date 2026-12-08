@@ -1,0 +1,5 @@
+# Preserve the bytes of source resources and standalone archive inputs.
+"/Resourse Pack/**" -text
+/Mods/Zombies/*/src/main/resources/** -text
+/Mods/Zombies/pl/standalone/** -text
+/Server/PL/template/** -text

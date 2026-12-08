@@ -1,0 +1,132 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"parent": "1",
+	"ambientocclusion": false,
+	"textures": {
+		"0": "custom:item/laser0",
+		"particle": "custom:item/laser0"
+	},
+	"elements": [
+		{
+			"name": "octagon",
+			"from": [-7, 16, 4.68629],
+			"to": [9, 16, 11.31371],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 6.5, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 16, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 6.5, 0], "texture": "#0"},
+				"up": {"uv": [16, 6.5, 0, 0], "texture": "#0"},
+				"down": {"uv": [16, 7, 0, 13.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "octagon",
+			"from": [-7, 4.68629, 0],
+			"to": [9, 11.31371, 0],
+			"rotation": {"angle": 45, "axis": "x", "origin": [1, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 3.5, 4, 5.25], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 1.75], "texture": "#0"},
+				"south": {"uv": [4, 0, 8, 1.75], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 1.75], "texture": "#0"},
+				"up": {"uv": [4, 0, 0, 0], "texture": "#0"},
+				"down": {"uv": [4, 0, 0, 0], "texture": "#0"}
+			}
+		},
+		{
+			"name": "octagon",
+			"from": [-7, 0, 4.68629],
+			"to": [9, 0, 11.31371],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 1.75, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 1.75, 0], "texture": "#0"},
+				"up": {"uv": [8, 3.5, 4, 1.75], "texture": "#0"},
+				"down": {"uv": [8, 3.5, 4, 5.25], "texture": "#0"}
+			}
+		},
+		{
+			"name": "octagon",
+			"from": [-7, 4.68629, 16],
+			"to": [9, 11.31371, 16],
+			"rotation": {"angle": 45, "axis": "x", "origin": [1, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 5.25, 4, 7], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 1.75], "texture": "#0"},
+				"south": {"uv": [4, 5.25, 8, 7], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 1.75], "texture": "#0"},
+				"up": {"uv": [4, 0, 0, 0], "texture": "#0"},
+				"down": {"uv": [4, 0, 0, 0], "texture": "#0"}
+			}
+		},
+		{
+			"name": "octagon",
+			"from": [-7, 4.68629, 0],
+			"to": [9, 11.31371, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 7, 4, 8.75], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 1.75], "texture": "#0"},
+				"south": {"uv": [4, 7, 8, 8.75], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 1.75], "texture": "#0"},
+				"up": {"uv": [4, 0, 0, 0], "texture": "#0"},
+				"down": {"uv": [4, 0, 0, 0], "texture": "#0"}
+			}
+		},
+		{
+			"name": "octagon",
+			"from": [-7, 0, 4.68629],
+			"to": [9, 0, 11.31371],
+			"rotation": {"angle": 45, "axis": "x", "origin": [1, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 1.75, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 1.75, 0], "texture": "#0"},
+				"up": {"uv": [12, 1.75, 8, 0], "texture": "#0"},
+				"down": {"uv": [12, 1.75, 8, 3.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "octagon",
+			"from": [-7, 4.68629, 16],
+			"to": [9, 11.31371, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 8, 8]},
+			"faces": {
+				"north": {"uv": [8, 3.5, 12, 5.25], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 1.75], "texture": "#0"},
+				"south": {"uv": [8, 5.25, 12, 7], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 1.75], "texture": "#0"},
+				"up": {"uv": [4, 0, 0, 0], "texture": "#0"},
+				"down": {"uv": [4, 0, 0, 0], "texture": "#0"}
+			}
+		},
+		{
+			"name": "octagon",
+			"from": [-7, 16, 4.68629],
+			"to": [9, 16, 11.31371],
+			"rotation": {"angle": 45, "axis": "x", "origin": [1, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 1.75, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 1.75, 0], "texture": "#0"},
+				"up": {"uv": [12, 8.75, 8, 7], "texture": "#0"},
+				"down": {"uv": [4, 8.75, 0, 10.5], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "octagon",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [0, 1, 2, 3, 4, 5, 6, 7]
+		}
+	]
+}

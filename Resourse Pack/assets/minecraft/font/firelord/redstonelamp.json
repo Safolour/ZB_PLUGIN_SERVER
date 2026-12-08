@@ -1,0 +1,18 @@
+{
+	"providers": [
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/redstonelamp/off.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF000"]
+		},
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/redstonelamp/on.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF001"]
+		}
+	]
+}

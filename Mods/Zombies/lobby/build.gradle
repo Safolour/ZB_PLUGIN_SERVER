@@ -1,0 +1,9 @@
+dependencies {
+    implementation project(path: ':zombies-lib', configuration: 'namedElements')
+}
+
+test {
+    def testRunDir = layout.buildDirectory.dir('test-run')
+    workingDir = testRunDir.get().asFile
+    doFirst { testRunDir.get().asFile.mkdirs() }
+}

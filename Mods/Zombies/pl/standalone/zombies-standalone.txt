@@ -1,0 +1,4 @@
+# PL standalone server options
+room-name=PL #1
+cheats=true
+manual-start=true

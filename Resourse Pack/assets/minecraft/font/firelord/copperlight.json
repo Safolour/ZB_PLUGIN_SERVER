@@ -1,0 +1,18 @@
+{
+	"providers": [
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/copperlight/off.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF000"]
+		},
+		{
+			"type": "bitmap",
+			"file": "minecraft:firelord/copperlight/on.png",
+			"ascent": 10,
+			"height": 14,
+			"chars": ["\uF001"]
+		}
+	]
+}

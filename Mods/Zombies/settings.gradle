@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        gradlePluginPortal()
+    }
+    resolutionStrategy {
+        eachPlugin {
+            if (requested.id.id == 'net.fabricmc.fabric-loom-remap') {
+                useModule("net.fabricmc:fabric-loom:${requested.version}")
+            }
+        }
+    }
+}
+rootProject.name = 'Zombies'
+['lib', 'lobby', 'pl'].each { module ->
+    include(":zombies-${module}")
+    project(":zombies-${module}").projectDir = file(module)
+}

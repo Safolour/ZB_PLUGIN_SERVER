@@ -1,0 +1,8957 @@
+[
+  {
+    "id": "practicegun",
+    "name": [
+      {
+        "translate": "zb.item.gun.practicegun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.practicegun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.practicegun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a6.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a1000\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatepracticegun",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatepracticegun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatepracticegun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatepracticegun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a6.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a1000\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7810 \u279c \u00a7a99\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.50s \u279c \u00a7a0.40\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.50s \u279c \u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a781 \u279c \u00a7a25\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "pistol",
+    "name": [
+      {
+        "translate": "zb.item.gun.pistol.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.pistol.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.pistol.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.pistol.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a6.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a300\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatepistol",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatepistol.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatepistol.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a6.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78300 \u279c \u00a7a450\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7810 \u279c \u00a7a14\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.50s \u279c \u00a7a0.40\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.50s \u279c \u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a781 \u279c \u00a7a2\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "rifle",
+    "name": [
+      {
+        "translate": "zb.item.gun.rifle.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.rifle.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a6.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a288\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a32\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterifle",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimaterifle.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterifle.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a786.0 \u279c \u00a7a8.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78288 \u279c \u00a7a315\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7832 \u279c \u00a7a35\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.50s \u279c \u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "shotgun",
+    "name": [
+      {
+        "translate": "zb.item.gun.shotgun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.shotgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.shotgun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a4.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a65\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a1.\u00a7a40\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a9\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateshotgun",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimateshotgun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateshotgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateshotgun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a4.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7865 \u279c \u00a7a80\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a781.40s \u279c \u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.50s \u279c \u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a11\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "magnum",
+    "name": [
+      {
+        "translate": "zb.item.gun.magnum.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.magnum.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a24.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a80\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a6\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a1.\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatemagnum",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatemagnum.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatemagnum.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7824.0 \u279c \u00a7a28.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7880 \u279c \u00a7a120\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a6\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a781.50s \u279c \u00a7a1.20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "machinegun",
+    "name": [
+      {
+        "translate": "zb.item.gun.machinegun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.machinegun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.machinegun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a3.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a450\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a55\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a12\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatemachinegun",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatemachinegun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatemachinegun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatemachinegun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a3.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78450 \u279c \u00a7a650\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7850 \u279c \u00a7a70\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.55s \u279c \u00a7a0.45\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.0s \u279c \u00a7a0.75\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a16\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "soulflamethrower",
+    "name": {
+      "translate": "zb.item.gun.soulflamethrower.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.soulflamethrower.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.soulflamethrower.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a550\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a85\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a10\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a64\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1-3\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a7.5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.11"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatesoulflamethrower",
+    "name": {
+      "translate": "zb.item.gun.ultimatesoulflamethrower.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatesoulflamethrower.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatesoulflamethrower.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a781.0 \u279c \u00a7a2.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a78550 \u279c \u00a7a\u00a7a850\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a85\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a10\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a783.00 \u279c \u00a7a1.80\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a64\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1-3\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a7.5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.11"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "sniper",
+    "name": [
+      {
+        "translate": "zb.item.gun.sniper.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.sniper.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.sniper.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.sniper.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a30.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a40\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a1.\u00a7a0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatesniper",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatesniper.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatesniper.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatesniper.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatesniper.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7830.0 \u279c \u00a7a40.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7840 \u279c \u00a7a60\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a784 \u279c \u00a7a5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a1.\u00a7a0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a782.0s \u279c \u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "rocketlauncher",
+    "name": [
+      {
+        "translate": "zb.item.gun.rocketlauncher.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.rocketlauncher.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.rocketlauncher.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a13.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a2.\u00a7a0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a3.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a256\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterocketlauncher",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimaterocketlauncher.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterocketlauncher.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterocketlauncher.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7813.0 \u279c \u00a7a18.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7820 \u279c \u00a7a32\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a782.0s \u279c \u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a783.0s \u279c \u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a256\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "eldergun",
+    "name": [
+      {
+        "translate": "zb.item.gun.eldergun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.eldergun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.eldergun.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.eldergun.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a15.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a60\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a90\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateeldergun",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimateeldergun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateeldergun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateeldergun.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateeldergun.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7815.0 \u279c \u00a7a20.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7860 \u279c \u00a7a100\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.90s \u279c \u00a7a0.80\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "zapper",
+    "name": [
+      {
+        "translate": "zb.item.gun.zapper.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.zapper.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.zapper.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a12.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a100\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatezapper",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatezapper.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatezapper.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatezapper.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7812.0 \u279c \u00a7a18.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78100 \u279c \u00a7a120\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a782.0s \u279c \u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "rainbowrifle",
+    "name": [
+      {
+        "translate": "zb.item.gun.rainbowrifle.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.rainbowrifle.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a5.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a240\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a40\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a7a3\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowrifle",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimaterainbowrifle.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrifle.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a785.0 \u279c \u00a7a6.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78240 \u279c \u00a7a288\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7830 \u279c \u00a7a36\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.40s \u279c \u00a7a0.30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.50s \u279c \u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a783 \u279c \u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowrifleii",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimaterainbowrifleii.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrifleii.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a786.0 \u279c \u00a7a6.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78288 \u279c \u00a7a312\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7836 \u279c \u00a7a39\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowrifleiii",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimaterainbowrifleiii.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrifleiii.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a786.5 \u279c \u00a7a7.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78312 \u279c \u00a7a336\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7839 \u279c \u00a7a42\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "golddigger",
+    "name": [
+      {
+        "translate": "zb.item.gun.golddigger.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.golddigger.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.golddigger.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a6.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a70\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a7\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimategolddigger",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimategolddigger.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddigger.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddigger.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a786.0 \u279c \u00a7a8.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7870 \u279c \u00a7a100\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a787 \u279c \u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.50s \u279c \u00a7a0.45\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.50s \u279c \u00a7a1.40\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimategolddiggerii",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimategolddiggerii.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddiggerii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddiggerii.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a788.0 \u279c \u00a7a10.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78100 \u279c \u00a7a130\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7810 \u279c \u00a7a13\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.45s \u279c \u00a7a0.40\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.40s \u279c \u00a7a1.30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimategolddiggeriii",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimategolddiggeriii.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddiggeriii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddiggeriii.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7810.0 \u279c \u00a7a12.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78130 \u279c \u00a7a160\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7813 \u279c \u00a7a16\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.40s \u279c \u00a7a0.35\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.30s \u279c \u00a7a1.20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimategolddiggeriv",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimategolddiggeriv.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddiggeriv.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddiggeriv.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7812.0 \u279c \u00a7a15.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78160 \u279c \u00a7a200\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7816 \u279c \u00a7a20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.35s \u279c \u00a7a0.30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.20s \u279c \u00a7a1.10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimategolddiggerv",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimategolddiggerv.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddiggerv.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimategolddiggerv.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7815.0 \u279c \u00a7a20.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78200 \u279c \u00a7a250\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7820 \u279c \u00a7a25\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.30s \u279c \u00a7a0.25\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.10s \u279c \u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "doubleshotgun",
+    "name": [
+      {
+        "translate": "zb.item.gun.doubleshotgun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.doubleshotgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.doubleshotgun.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.doubleshotgun.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a7.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a2\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a3.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a12\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatedoubleshotgun",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatedoubleshotgun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotgun.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotgun.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a7.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7820 \u279c \u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a2\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a783.0s \u279c \u00a7a2.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a16\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatedoubleshotgunii",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatedoubleshotgunii.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotgunii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotgunii.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotgunii.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a787.0 \u279c \u00a7a8.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7830 \u279c \u00a7a36\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a2\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatedoubleshotguniii",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatedoubleshotguniii.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotguniii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotguniii.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatedoubleshotguniii.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a8.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7836 \u279c \u00a7a42\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a2\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a782.50s \u279c \u00a7a2.30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a24\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "soaker",
+    "name": [
+      {
+        "translate": "zb.item.gun.soaker.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.soaker.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a5.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a256\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a32\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a25\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatesoaker",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatesoaker.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatesoaker.lore.0"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a785.0 \u279c \u00a7a8.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78256 \u279c \u00a7a320\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a32\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.25s \u279c \u00a7a0.20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a781.50s \u279c \u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "flamethrower",
+    "name": [
+      {
+        "translate": "zb.item.gun.flamethrower.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.flamethrower.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.flamethrower.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a350\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a3.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateflamethrower",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimateflamethrower.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateflamethrower.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateflamethrower.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78350 \u279c \u00a7a500\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a783.0s \u279c \u00a7a1.80\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "airgun",
+    "name": [
+      {
+        "translate": "zb.item.gun.airgun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.airgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.airgun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a6.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a120\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a1.\u00a7a0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateairgun",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimateairgun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateairgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateairgun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a786.0 \u279c \u00a7a7.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78120 \u279c \u00a7a150\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a10\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a781.0s \u279c \u00a7a0.75\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "musicgun",
+    "name": [
+      {
+        "translate": "zb.item.gun.musicgun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.musicgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.musicgun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a12.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a252\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a8\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a70\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a0.70\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatemusicgun",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatemusicgun.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatemusicgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatemusicgun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7812.0 \u279c \u00a7a16.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78252 \u279c \u00a7a280\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a788 \u279c \u00a7a12\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a70\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a0.70\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "rainbowshotgun",
+    "name": {
+      "translate": "zb.item.gun.rainbowshotgun.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.rainbowshotgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.rainbowshotgun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a2.5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a90\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a6\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a95\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a6\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            "\u00a7a2\u00a7r"
+          ],
+          "translate": "zb.item.gun.6"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowshotgun",
+    "name": {
+      "translate": "zb.item.gun.ultimaterainbowshotgun.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowshotgun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowshotgun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a782.5 \u279c \u00a7a3.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7890 \u279c \u00a7a\u00a7a100\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a786 \u279c \u00a7a\u00a7a9\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a780.95 \u279c \u00a7a0.80\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a783.50 \u279c \u00a7a3.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a786 \u279c \u00a7a\u00a7a8\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            "\u00a7a2\u00a7r"
+          ],
+          "translate": "zb.item.gun.6"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowshotgunii",
+    "name": {
+      "translate": "zb.item.gun.ultimaterainbowshotgunii.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowshotgunii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowshotgunii.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a783.0 \u279c \u00a7a3.5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a78100 \u279c \u00a7a\u00a7a110\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a789 \u279c \u00a7a\u00a7a12\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a780.80 \u279c \u00a7a0.65\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a783.00 \u279c \u00a7a2.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a788 \u279c \u00a7a\u00a7a10\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            "\u00a782 \u279c \u00a7a\u00a7a3\u00a7r\u00a7r"
+          ],
+          "translate": "zb.item.gun.6"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowshotguniii",
+    "name": {
+      "translate": "zb.item.gun.ultimaterainbowshotguniii.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowshotguniii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowshotguniii.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a783.5 \u279c \u00a7a4.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a78110 \u279c \u00a7a\u00a7a120\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7812 \u279c \u00a7a\u00a7a15\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a780.65 \u279c \u00a7a0.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a782.50 \u279c \u00a7a2.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7810 \u279c \u00a7a\u00a7a12\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            "\u00a7a3\u00a7r"
+          ],
+          "translate": "zb.item.gun.6"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "rainbowsniper",
+    "name": [
+      {
+        "translate": "zb.item.gun.rainbowsniper.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.rainbowsniper.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.rainbowsniper.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.rainbowsniper.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a6.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a30\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a8\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a2.\u00a7a0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a7a2\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.9",
+          "with": [
+            {
+              "text": "\u00a7a0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowsniper",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimaterainbowsniper.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniper.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniper.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniper.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a786.5 \u279c \u00a7a8.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7830 \u279c \u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a788 \u279c \u00a7a12\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a782.0s \u279c \u00a7a1.60\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a782 \u279c \u00a7a3\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.9",
+          "with": [
+            {
+              "text": "\u00a780 \u279c \u00a7a\u00a7a1\u00a7r\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowsniperii",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimaterainbowsniperii.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniperii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniperii.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniperii.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a788.0 \u279c \u00a7a9.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7850 \u279c \u00a7a70\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7812 \u279c \u00a7a16\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a781.60s \u279c \u00a7a1.20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a783 \u279c \u00a7a4\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.9",
+          "with": [
+            {
+              "text": "\u00a781 \u279c \u00a7a\u00a7a2\u00a7r\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowsniperiii",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimaterainbowsniperiii.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniperiii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniperiii.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowsniperiii.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a789.5 \u279c \u00a7a11.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7870 \u279c \u00a7a90\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7816 \u279c \u00a7a20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a781.20s \u279c \u00a7a0.80\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a64\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a784 \u279c \u00a7a5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.9",
+          "with": [
+            {
+              "text": "\u00a782 \u279c \u00a7a\u00a7a3\u00a7r\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "lament",
+    "name": [
+      {
+        "translate": "zb.item.gun.lament.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.lament.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.lament.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.lament.lore.2"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.lament.lore.3"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.lament.lore.4"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.lament.lore.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a3.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a120\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a6\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a1.\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a24\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a7a6\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.7",
+          "with": [
+            {
+              "text": "\u00a7a3\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatelament",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatelament.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatelament.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatelament.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatelament.lore.2"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatelament.lore.3"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatelament.lore.4"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatelament.lore.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a783.0 \u279c \u00a7a4.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78120 \u279c \u00a7a140\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a786 \u279c \u00a7a7\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a1.\u00a7a50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a24\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a786 \u279c \u00a7a7\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.7",
+          "with": [
+            {
+              "text": "\u00a7a3\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "season_spring",
+    "name": {
+      "translate": "zb.item.gun.season_spring.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.season_spring.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.season_spring.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a8.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a240\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a10\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.40\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.40\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a28\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateseason_spring",
+    "name": {
+      "translate": "zb.item.gun.ultimateseason_spring.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_spring.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_spring.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a8.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a78240 \u279c \u00a7a360\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7810 \u279c \u00a7a16\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a780.40 \u279c \u00a7a0.30\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a781.40 \u279c \u00a7a1.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a28\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "season_summer",
+    "name": {
+      "translate": "zb.item.gun.season_summer.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.season_summer.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.season_summer.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.season_summer.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.season_summer.lore.3",
+          "with": [
+            {
+              "translate": "\u00a7e%s",
+              "italic": false,
+              "with": [
+                {
+                  "keybind": "key.drop",
+                  "color": "yellow",
+                  "italic": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a600\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a35\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a25\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a2.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a32\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateseason_summer",
+    "name": {
+      "translate": "zb.item.gun.ultimateseason_summer.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_summer.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_summer.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_summer.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_summer.lore.3",
+          "with": [
+            {
+              "translate": "\u00a7e%s",
+              "italic": false,
+              "with": [
+                {
+                  "keybind": "key.drop",
+                  "color": "yellow",
+                  "italic": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a78600 \u279c \u00a7a\u00a7a800\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7835 \u279c \u00a7a\u00a7a45\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a25\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a782.00 \u279c \u00a7a1.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a32\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ]
+    ]
+  },
+  {
+    "id": "season_autumn",
+    "name": {
+      "translate": "zb.item.gun.season_autumn.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.season_autumn.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.season_autumn.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.season_autumn.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a12.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a350\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a7\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a32\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateseason_autumn",
+    "name": {
+      "translate": "zb.item.gun.ultimateseason_autumn.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_autumn.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_autumn.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_autumn.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a12.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a78350 \u279c \u00a7a\u00a7a550\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a787 \u279c \u00a7a\u00a7a15\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a780.50 \u279c \u00a7a0.40\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a781.50 \u279c \u00a7a1.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a32\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "season_winter",
+    "name": {
+      "translate": "zb.item.gun.season_winter.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.season_winter.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.season_winter.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a4.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a180\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a8\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.60\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.80\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a24\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a2\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateseason_winter",
+    "name": {
+      "translate": "zb.item.gun.ultimateseason_winter.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_winter.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateseason_winter.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a4.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a78180 \u279c \u00a7a280\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a788 \u279c \u00a7a12\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a780.60 \u279c \u00a7a0.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a781.80 \u279c \u00a7a1.20\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a24\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a2\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "snowballcannon",
+    "name": [
+      {
+        "translate": "zb.item.gun.snowballcannon.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.snowballcannon.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.snowballcannon.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.snowballcannon.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a9.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a128\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a6\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a2.\u00a7a0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a2.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a256\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimatesnowballcannon",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimatesnowballcannon.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimatesnowballcannon.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatesnowballcannon.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimatesnowballcannon.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a789.0 \u279c \u00a7a12.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a78128 \u279c \u00a7a160\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a786 \u279c \u00a7a8\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a782.0s \u279c \u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a782.50s \u279c \u00a7a2.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a256\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "rainbowrocketlauncher",
+    "name": {
+      "translate": "zb.item.gun.rainbowrocketlauncher.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.rainbowrocketlauncher.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.rainbowrocketlauncher.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a8.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a40\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a4\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.\u00a7a50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a256\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            "\u00a7a2\u00a7r"
+          ],
+          "translate": "zb.item.gun.6"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowrocketlauncher",
+    "name": {
+      "translate": "zb.item.gun.ultimaterainbowrocketlauncher.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrocketlauncher.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrocketlauncher.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a788.0 \u279c \u00a7a11.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7840 \u279c \u00a7a\u00a7a72\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a784 \u279c \u00a7a\u00a7a6\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a781.50 \u279c \u00a7a1.80\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a783.00 \u279c \u00a7a2.80\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a256\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            "\u00a782 \u279c \u00a7a\u00a7a3\u00a7r\u00a7r"
+          ],
+          "translate": "zb.item.gun.6"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowrocketlauncherii",
+    "name": {
+      "translate": "zb.item.gun.ultimaterainbowrocketlauncherii.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrocketlauncherii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrocketlauncherii.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7811.0 \u279c \u00a7a14.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7872 \u279c \u00a7a\u00a7a112\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a786 \u279c \u00a7a\u00a7a8\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a781.80 \u279c \u00a7a2.10\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a782.80 \u279c \u00a7a2.60\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a256\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            "\u00a783 \u279c \u00a7a\u00a7a4\u00a7r\u00a7r"
+          ],
+          "translate": "zb.item.gun.6"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimaterainbowrocketlauncheriii",
+    "name": {
+      "translate": "zb.item.gun.ultimaterainbowrocketlauncheriii.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrocketlauncheriii.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimaterainbowrocketlauncheriii.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7814.0 \u279c \u00a7a17.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a78112 \u279c \u00a7a\u00a7a160\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a788 \u279c \u00a7a\u00a7a10\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a782.10 \u279c \u00a7a2.40\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a782.60 \u279c \u00a7a2.40\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a256\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            "\u00a784 \u279c \u00a7a\u00a7a5\u00a7r\u00a7r"
+          ],
+          "translate": "zb.item.gun.6"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ashesflamethrower",
+    "name": [
+      {
+        "translate": "zb.item.gun.ashesflamethrower.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ashesflamethrower.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ashesflamethrower.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ashesflamethrower.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a1000\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a28\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a25\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a4.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a6\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.7",
+          "with": [
+            {
+              "text": "\u00a7a0.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.9",
+          "with": [
+            {
+              "text": "\u00a7a2\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.12",
+          "with": [
+            {
+              "text": "\u00a7a1-3\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.11",
+          "with": [
+            {
+              "text": "\u00a7a7.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateashesflamethrower",
+    "name": [
+      {
+        "translate": "zb.item.gun.ultimateashesflamethrower.name"
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateashesflamethrower.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateashesflamethrower.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateashesflamethrower.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a1.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a1000\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7828 \u279c \u00a7a36\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a780.25s \u279c \u00a7a0.20\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a784.0s \u279c \u00a7a3.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a7\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.7",
+          "with": [
+            {
+              "text": "\u00a7a0.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.9",
+          "with": [
+            {
+              "text": "\u00a7a2\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.12",
+          "with": [
+            {
+              "text": "\u00a7a1-3\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.11",
+          "with": [
+            {
+              "text": "\u00a7a7.5\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "aurora",
+    "name": {
+      "translate": "zb.item.gun.aurora.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.aurora.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.aurora.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.aurora.lore.2"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.aurora.lore.3"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.aurora.lore.4"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.aurora.lore.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a40.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a40\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a4\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a2.\u00a7a00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1024\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a2\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "zb.item.gun.infinity"
+            }
+          ],
+          "translate": "zb.item.gun.9"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ultimateaurora",
+    "name": {
+      "translate": "zb.item.gun.ultimateaurora.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.ultimateaurora.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateaurora.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateaurora.lore.2"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateaurora.lore.3"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateaurora.lore.4"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.ultimateaurora.lore.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7840.0 \u279c \u00a7a70.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7840 \u279c \u00a7a\u00a7a70\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a784 \u279c \u00a7a\u00a7a7\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a782.00 \u279c \u00a7a1.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a783.50 \u279c \u00a7a2.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1024\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a782 \u279c \u00a7a\u00a7a3\u00a7r\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "zb.item.gun.infinity"
+            }
+          ],
+          "translate": "zb.item.gun.9"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "resonance",
+    "name": {
+      "translate": "zb.item.gun.resonance.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.resonance.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.resonance.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.resonance.lore.2"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.resonance.lore.3"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.resonance.lore.4"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.resonance.lore.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a500\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.\u00a7a00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a30\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a2\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.9"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a50.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.24"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "italic": false,
+              "keybind": "key.drop",
+              "color": "yellow"
+            }
+          ],
+          "translate": "zb.item.gun.resonance.lore.6"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "parallax",
+    "name": {
+      "translate": "zb.item.gun.parallax.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.parallax.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.parallax.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.parallax.lore.2"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.parallax.lore.3"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.parallax.lore.4"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.parallax.lore.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "zb.item.gun.infinity"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a10\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "zb.item.gun.infinity"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a5\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.7"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "italic": false,
+              "keybind": "key.sneak",
+              "color": "yellow"
+            }
+          ],
+          "translate": "zb.item.gun.parallax.lore.6"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "function",
+    "name": [
+      {
+        "translate": "zb.item.gun.function.name",
+        "with": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ],
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.function.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.function.lore.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.function.lore.2"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.0",
+          "with": [
+            {
+              "text": "\u00a7a10.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.1",
+          "with": [
+            {
+              "text": "\u00a7a1000\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.2",
+          "with": [
+            {
+              "text": "\u00a7a99\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.3",
+          "with": [
+            {
+              "text": "\u00a7a0.\u00a7a25\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.4",
+          "with": [
+            {
+              "text": "\u00a7a1.50\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.5",
+          "with": [
+            {
+              "text": "\u00a7a32\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.6",
+          "with": [
+            {
+              "text": "\u00a7a3\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.12",
+          "with": [
+            {
+              "text": "\u00a7a3\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.11",
+          "with": [
+            {
+              "text": "\u00a7a5.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.24",
+          "with": [
+            {
+              "text": "\u00a7a3000.0\u00a7r"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.25",
+          "with": [
+            {
+              "translate": "zb.item.gun.infinity"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.function.lore.3",
+          "with": [
+            {
+              "keybind": "key.drop",
+              "color": "yellow",
+              "italic": false
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "coppergun",
+    "name": {
+      "translate": "zb.item.gun.coppergun.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.coppergun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.coppergun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a28.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a191\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a17\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a64\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "exposedcoppergun",
+    "name": {
+      "translate": "zb.item.gun.exposedcoppergun.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.exposedcoppergun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.exposedcoppergun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a21.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a133\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a7\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a40\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1.50\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a48\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.13"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "weatheredcoppergun",
+    "name": {
+      "translate": "zb.item.gun.weatheredcoppergun.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.weatheredcoppergun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.weatheredcoppergun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a14.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a65\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a4\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a30\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a3.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a32\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a8\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "oxidizedcoppergun",
+    "name": {
+      "translate": "zb.item.gun.oxidizedcoppergun.name"
+    },
+    "lore": [
+      [
+        {
+          "translate": "zb.item.gun.oxidizedcoppergun.lore.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.oxidizedcoppergun.lore.1"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a50.0\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.0"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a7\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.1"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.2"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a0.\u00a7a20\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.3"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a10.00\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.4"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a24\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.5"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a1\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.9"
+        }
+      ],
+      [
+        {
+          "with": [
+            {
+              "translate": "\u00a7a10\u00a7r"
+            }
+          ],
+          "translate": "zb.item.gun.12"
+        }
+      ],
+      [
+        {
+          "text": ""
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.0"
+        }
+      ],
+      [
+        {
+          "translate": "zb.item.gun.end.1"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "paradox",
+    "name": {
+      "translate": "zb.item.gun.paradox.name"
+    },
+    "lore": [
+      {
+        "translate": "zb.item.gun.paradox.lore.0"
+      },
+      {
+        "translate": "zb.item.gun.paradox.lore.1"
+      },
+      {
+        "translate": "zb.item.gun.paradox.lore.2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "translate": "zb.item.gun.0",
+        "with": [
+          {
+            "text": "10.0",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.1",
+        "with": [
+          {
+            "text": "1000",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.2",
+        "with": [
+          {
+            "text": "99",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.3",
+        "with": [
+          {
+            "text": "1.00",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.4",
+        "with": [
+          {
+            "text": "1.50",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.5",
+        "with": [
+          {
+            "text": "256",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.6",
+        "with": [
+          {
+            "text": "6",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.9",
+        "with": [
+          {
+            "translate": "zb.item.gun.infinity"
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.30",
+        "with": [
+          {
+            "text": "50.0",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "text": ""
+      },
+      {
+        "translate": "zb.item.gun.end.0"
+      },
+      {
+        "translate": "zb.item.gun.end.1"
+      },
+      {
+        "translate": "zb.item.gun.paradox.lore.4",
+        "with": [
+          {
+            "keybind": "key.swapOffhand",
+            "color": "yellow",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.paradox.lore.5",
+        "with": [
+          {
+            "keybind": "key.drop",
+            "color": "yellow",
+            "italic": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paradox_dream",
+    "name": {
+      "translate": "zb.item.gun.paradox.name"
+    },
+    "lore": [
+      {
+        "translate": "zb.item.gun.paradox.lore0.0"
+      },
+      {
+        "translate": "zb.item.gun.paradox.lore0.1"
+      },
+      {
+        "text": ""
+      },
+      {
+        "translate": "zb.item.gun.0",
+        "with": [
+          {
+            "text": "100.0",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.1",
+        "with": [
+          {
+            "text": "1000",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.2",
+        "with": [
+          {
+            "text": "99",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.3",
+        "with": [
+          {
+            "text": "0.5",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.4",
+        "with": [
+          {
+            "text": "0.5",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.5",
+        "with": [
+          {
+            "text": "256",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.6",
+        "with": [
+          {
+            "text": "11",
+            "color": "green",
+            "italic": false
+          }
+        ]
+      },
+      {
+        "translate": "zb.item.gun.9",
+        "with": [
+          {
+            "translate": "zb.item.gun.infinity"
+          }
+        ]
+      },
+      {
+        "text": ""
+      },
+      {
+        "translate": "zb.item.gun.end.0"
+      },
+      {
+        "translate": "zb.item.gun.end.1"
+      },
+      {
+        "translate": "zb.item.gun.paradox.lore0.2",
+        "with": [
+          {
+            "keybind": "key.drop",
+            "color": "yellow",
+            "italic": false
+          }
+        ]
+      }
+    ]
+  }
+]
