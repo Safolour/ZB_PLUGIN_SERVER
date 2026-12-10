@@ -61,6 +61,7 @@ final class FirelordNeutralization {
 
     boolean active() { return stage != Stage.IDLE && stage != Stage.DONE; }
     boolean done() { return stage == Stage.DONE; }
+    void stopAttacks() { ghast.stopAttacks(); }
     int alive() { return (ghast.present() ? 1 : 0) + apostle.alive(); }
     boolean slash(ServerPlayerEntity player, Entity entity) { return ghast.slash(entity) || apostle.slash(player, entity); }
     NeutralizationGhast ghast() { return ghast; }

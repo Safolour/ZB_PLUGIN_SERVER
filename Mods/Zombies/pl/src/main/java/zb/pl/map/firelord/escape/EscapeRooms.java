@@ -1,5 +1,7 @@
 package zb.pl.map.firelord.escape;
 
+import java.util.List;
+import java.util.function.Predicate;
 import net.minecraft.util.math.MathHelper;
 
 /** The branch overlap depends on each actor's own history. Only X and Z define a room. */
@@ -25,6 +27,43 @@ final class EscapeRooms {
         }
 
         boolean contains(int x, int z) { return x >= minX && x <= maxX && z >= minZ && z <= maxZ; }
+    }
+
+    /**
+     * Computes the existing chase acceleration. With at most one living adventurer, an open
+     * transit-room exit and its next room share the original 0.3 blocks/second pace.
+     */
+    static boolean fast(Room ghast, List<Room> adventurers, Predicate<String> gateOpen) {
+        if (ghast.order <= 0) return false;
+        if (adventurers.size() <= 1) {
+            return adventurers.stream().noneMatch(player -> sameOpenTransitSpace(ghast, player, gateOpen));
+        }
+
+        int oldestRoom = 99;
+        boolean occupied = false;
+        for (var player : adventurers) {
+            if (player.order > 0) oldestRoom = Math.min(oldestRoom, player.order);
+            if (player == ghast) occupied = true;
+        }
+        return !occupied || ghast.order != oldestRoom;
+    }
+
+    static boolean sameOpenTransitSpace(Room first, Room second, Predicate<String> gateOpen) {
+        if (first == second) return true;
+        var gate = transitGate(first, second);
+        return gate != null && gateOpen.test(gate);
+    }
+
+    private static String transitGate(Room first, Room second) {
+        if (pair(first, second, Room.FIRST_HUB, Room.FIRST_EAST)) return "1a";
+        if (pair(first, second, Room.FIRST_HUB, Room.FIRST_SOUTH)) return "1b";
+        if (pair(first, second, Room.SECOND_HUB, Room.OUTER_EAST)) return "4a";
+        if (pair(first, second, Room.SECOND_HUB, Room.OUTER_SOUTH)) return "4b";
+        return null;
+    }
+
+    private static boolean pair(Room first, Room second, Room transit, Room next) {
+        return first == transit && second == next || first == next && second == transit;
     }
 
     private Branch history = Branch.NONE;

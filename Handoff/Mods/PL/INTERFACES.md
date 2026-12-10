@@ -131,7 +131,7 @@
 | `NeutralizationMeteors.schedule(waveTick)`／`target(at)`／`tick(active)` | 每轮扫场从 91 个旧点选 51 个，分八批预告。追踪按玩家 XZ 放置影子。陨石生成时刻和移动首拍按种类区分，碰罩时清除成对显示与影子。落点用 2 格水平半径和玩家碰撞框判定，先扣范围内的护罩生命，再处理未被覆盖的冒险参战者。 |
 | `FirelordSunflare.queue()`／`tick(body, active, traveling, interruptAssault)`／`busy()` | 首次日蚀发球后推进 100 tick 预热。仍在普通飞行则等落地，起招调用取消普通攻击回调。从第一帧开始计 200 tick，每 5 tick 按水平坐标百分位结算 7 格内的立即技能伤害和圈外 1 点金血。`busy()` 在预热和追击期间让遭遇模块延后第二次护盾。 |
 | `MatchModule.applySkillDamage(player, tenths, cause)` | 技能按装备、格挡、增益及金血扣减后应用到玩家，致命时调用 `PlayerRecovery`。 |
-| `NeutralizationGhast.tick(active, canShoot, movementBeats)` | `FirelordNeutralization` 独立分配移动和发射资格。P5 让 `EscapeChase` 接管移动，保留一拍一次的发射时钟。投弹时跳过新发射，已有弹道保持更新。`NeutralizationBolts` 处理护罩、玩家与敌人的命中，再向既有伤害通道提交数值。 |
+| `NeutralizationGhast.tick(active, canShoot, movementBeats)` | `FirelordNeutralization` 独立分配移动和发射资格。P5 撤离阶段调用 `stopAttacks()`，清除蓄力与所有在途弹并永久停火至本回合清理；恶魂仍由 `EscapeChase` 接管移动。投弹阶段只暂停新发射，已有弹道仍按独立时钟更新。`NeutralizationBolts` 处理护罩、玩家与敌人的命中，再向既有伤害通道提交数值。 |
 | `AshApostle.land(at)`／`tick(active, waveBeat, pending)` | 第一只落地为使徒，其后为傀儡。仍有在途目标或存活傀儡时保留使徒锁定。`waveBeat` 大于零时读原援军时钟，投弹后由使徒的独立时钟继续蓄力。 |
 | `AshApostleLaser.tick(body, active, waveBeat)`／`clear()` | 蓄力设原击退抗性，符文出生后逐拍换模且固定在原点。射线重新瞄准，并按原半格坐标收集玩家与护罩命中。护罩先扣 120，仍受罩保护的玩家跳过伤害。其余命中走 `applyImmediateSkillDamage()` 并附加三秒凋零和缓慢。 |
 | `FirelordShelter.start(at)`／`protects(position)`／`intercept(position, tenths)`／`tick()` | 护罩法球以原脚底坐标为中心。吸收半径 5 格，普通敌人从 5.4 格起计接触且在 5.15 格内推离。每满 20 拍按有效攻击扣罩血。每拍拍出原阶段粒子和条形血量显示。 |
@@ -159,7 +159,7 @@
 | `EscapeTerrain.tick(active)`／`clear()` | `FirelordEscape` 在撤离、供电到回程之间驱动，并传入 `CoreContactDamage.lava()` 与实时参战查询。先处理熔岩柱伤害，再按当前冒险参战状态施加升力。离柱或倒地会清除缓降。遇到高等级漂浮时保留并在后续 tick 重试清理。风扇按玩家碰撞框和脚底千分位高度施加漂浮 VIII，塌陷板按原标记的 X/Z 方块中心感应冒险参战者的碰撞框。第 16 拍拆板，第 76 拍复原，均从同一中心偏移发声画，可同拍重新感应，离场时复原还未恢复的板。风扇、黏液和地板提示沿用无游戏内粒子档筛选的原派发。 |
 | `EscapeReturnPortals.tick(active)`／`returning()`／`clear()` | `FirelordEscape` 在供电后调用。每 tick 两种门各一帧，在全量和较少档同样播放、关闭档不发。用实时参战资格选门，先红后紫；触发第 70 tick 换为淡出，第 72 tick 向逃亡模块交回完成信号。 |
 | `MatchNotices.screenTransition(effect, tint)` | `IRIS` 返回 `U+E000`，`NOISE` 返回 `U+E004`，使用 `minecraft:screen/transition` 和指定颜色。返回门调用 `title()`，日蚀调用 `directTitle()`。该方法返回指定字形的文字组件，发送方决定受众、顺序和淡入停留参数。客户端须加载共享包。 |
-| `EscapeChase.tick(active)`／`hit()` | 门状态决定分支。按局部朝向移动，按各实体当前房间、在线冒险人数和受击计时选速度。中段转向节点及 `601`、`701` 末节点可以对齐落点。到达末节点或接触未开放的方块大门时先提交斩杀，返回门仍按独立时钟处理。 |
+| `EscapeChase.tick(active)`／`hit()` | 门状态决定分支。按局部朝向移动，按实际存活冒险参战者的房间与受击计时选速度；人数不超过 1 时，只有开放 1a/1b 或 4a/4b 对应中转出口才将中转房和下一房合并，沿用 0.3 blocks/s 基准。多人时维持原房间和最早参战者加速判定。中段转向节点及 `601`、`701` 末节点可以对齐落点。到达末节点或接触未开放的方块大门时先提交斩杀，返回门仍按独立时钟处理。 |
 | `RoundModule.firelordEscapeFailed()` | `MatchModule` 查询到 R40 撤离失败时，结算当前倒地及存活的参战者。旁观者可以看到共享结果。 |
 | `PlayerMotion.look(player, yaw, pitch)` | 只更新服务器和客户端视角，不发送坐标瞬移，也不改变当前速度；供灵魂反应和地板的视角变化共用。 |
 | `WallShops.startCore()`／`stopCore()` | 第 2 枚炸弹后在两个原坐标生成同一灵魂火焰发射器商品，离开 R40 后单独清理。 |
@@ -315,7 +315,7 @@
 | `MapRuntime.allowsMobTarget(player)` | 原版生物选择玩家目标时交给当前地图。PL 使用 `MatchModule.canUseShop()` 核对参战身份及存活状态。原生攻击和伤害亦接入名单判定。 |
 | `GunModule.tick(online)` | `selectedGun()` 统一解析普通、终极冲锋枪及其回音。每拍同步临时 `zb_pl:machinegun_speed` 修饰符，存活参战时增加 50% 基础移速。 |
 | `FirelordEscape.hitPursuer()` | P5 火焰领主锁血命中和中和恶魂接触共用追逐命中入口。处在可减速区间时设为 40 拍，基础步长为每拍 0.010 格。房间加速依旧优先。 |
-| `EscapeChase.tick(active)` | 按已登记参战者计算房间速度，追逐中推进 12 格灼热领域。关闭的方块大门和中央末点共用失利。 |
+| `EscapeChase.tick(active)` | 按已登记且存活的冒险参战者计算房间速度；不超过 1 人时，已开放的中转出口可使相邻下一房并入同一区域并沿用 0.3 blocks/s 基准，多人不合并。追逐中推进 12 格灼热领域。关闭的方块大门和中央末点共用失利。 |
 | `InstanceCommand.run(room)` | 持启动锁和停机锁迁移上一版玩法 JAR，再更新端口和房间名，启动同一 UUID 的空间。 |
 | `ActorVisibility.hide(actor)`／`reveal(actor)` | 模型载体和可命中外壳保留持续隐身，切换起源和泰坦时由出场入口解除。 |
 

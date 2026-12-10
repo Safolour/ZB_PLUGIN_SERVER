@@ -34,7 +34,7 @@ final class NeutralizationGhast {
     private Vec3d destination;
     private int goalAge;
     private int motionX, motionY, motionZ;
-    private boolean bombing, arrivedForBomb;
+    private boolean bombing, arrivedForBomb, attacksStopped;
     private Runnable chaseHit = () -> {};
 
     NeutralizationGhast(ServerWorld world, FirelordVisuals visuals, FirelordShelter shelter, GunModule guns,
@@ -82,6 +82,13 @@ final class NeutralizationGhast {
 
     GhastEntity body() { return body; }
     void chaseHit(Runnable callback) { chaseHit = callback; }
+
+    void stopAttacks() {
+        if (attacksStopped) return;
+        attacksStopped = true;
+        bolts.clear();
+    }
+
     boolean present() { return body != null && body.isAlive() && !body.isRemoved(); }
     Vec3d position() { return body.getPos(); }
     boolean atBombSite() { return present() && arrivedForBomb; }
@@ -117,7 +124,7 @@ final class NeutralizationGhast {
 
     void tick(List<ServerPlayerEntity> active, boolean canShoot, int movementBeats) {
         if (present()) {
-            if (canShoot && !bombing) bolts.tickCharge(body, active);
+            if (canShoot && !bombing && !attacksStopped) bolts.tickCharge(body, active);
             for (int beat = 0; beat < movementBeats; beat++) move();
         }
         bolts.tickBolts(active);
@@ -142,7 +149,7 @@ final class NeutralizationGhast {
             body = null;
         }
         bolts.clear();
-        bombing = arrivedForBomb = false;
+        bombing = arrivedForBomb = attacksStopped = false;
         goalAge = 0;
         motionX = motionY = motionZ = 0;
     }

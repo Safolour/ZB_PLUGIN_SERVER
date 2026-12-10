@@ -148,6 +148,7 @@ public final class FirelordEncounter {
         projectiles.tick(active);
         beams.tick(active);
         var phase = vital.phase();
+        if (phase == FirelordVitals.Phase.ESCAPE) neutralization.stopAttacks();
         neutralization.tick(active, phase == FirelordVitals.Phase.ECLIPSE && !eclipse.waiting(),
                 !escape.chaseOwns(neutralization.ghast().body()));
         eclipse.tickEffects(active);

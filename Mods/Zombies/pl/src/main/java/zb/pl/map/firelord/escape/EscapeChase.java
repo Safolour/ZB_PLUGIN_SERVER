@@ -1,5 +1,6 @@
 package zb.pl.map.firelord.escape;
 
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -62,15 +63,14 @@ final class EscapeChase {
         if (doors.touchesClosedDoor(at)) return false;
         var direction = target.subtract(at);
         var room = ghastRoom.at(at.x, at.z);
-        int oldestRoom = 99;
-        boolean occupied = false;
-        var adventurers = active.stream().filter(player -> player.interactionManager.getGameMode() == GameMode.ADVENTURE).toList();
+        var adventurers = active.stream().filter(player -> player.isAlive() && !player.isRemoved()
+                && player.interactionManager.getGameMode() == GameMode.ADVENTURE).toList();
+        var adventurerRooms = new ArrayList<EscapeRooms.Room>(adventurers.size());
         for (var player : adventurers) {
-            var current = participants.computeIfAbsent(player.getUuid(), ignored -> new EscapeRooms()).at(player.getX(), player.getZ());
-            if (current.order > 0) oldestRoom = Math.min(oldestRoom, current.order);
-            if (current == room) occupied = true;
+            adventurerRooms.add(participants.computeIfAbsent(player.getUuid(), ignored -> new EscapeRooms())
+                    .at(player.getX(), player.getZ()));
         }
-        fast = room.order > 0 && (!occupied || room.order != oldestRoom);
+        fast = EscapeRooms.fast(room, adventurerRooms, gate -> doors.state(gate) == EscapeDoors.State.OPEN);
         double speed = fast ? 0.075 : hitTicks > 0 ? 0.010 : adventurers.size() <= 1 ? 0.015 : 0.035;
         for (var player : adventurers) {
             if (player.squaredDistanceTo(at) <= AURA_RANGE_SQUARED) damage.hit(player, AURA_DAMAGE, AURA);

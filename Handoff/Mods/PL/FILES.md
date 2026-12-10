@@ -405,14 +405,15 @@
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/LegionSouls.java` | R40 信徒死亡后的飞行、落点判定、护罩阻挡及原地面爆发。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/NeutralizationBolts.java` | 恶魂统一蓄力、无目标保留满蓄力、固定小步弹道、原粒子环、护罩拦截与爆发。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/NeutralizationBomb.java` | 两枚炸弹的显示、挂载、开场预警、倒计时、落地声画与带原文来源的技能伤害。 |
-| `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/NeutralizationGhast.java` | 中和恶魂的生成、巡航、单独更新的射击与弹道、灰烬援军落地预警、载弹飞行和逃亡追逐交接。登记旧服专用枪击反馈路由；记录中和恶魂免除普通枪击推力。追逐期间枪击或近战接触可请求共享的减速。 | 该恶魂保留原服独立死亡分支，不参与普通目标清理；清场由 R40 遭遇入口调用 `clear()` 并注销弹幕。 |
+| `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/NeutralizationGhast.java` | 中和恶魂生成、巡航、单独更新的射击与弹道、灰烬援军落地预警、载弹飞行和逃亡追逐交接。登记旧服专用枪击反馈路由并保持免推；P5 撤离开始时清除蓄力和在途弹并停止攻击，追逐接触仍可请求共享减速；保留独立死亡与清理路径，不参与普通目标清理。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/NeutralizationMeteors.java` | R40 的格点扫场和追踪陨石、地面影子和双熔岩块、护罩采样、落点和命中。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/SpiritCommander.java` | 管理灵魂指令者、傀儡守护和光链。傀儡跟随司令塔存活状态同步旧服专用／公共枪击反馈路由。指令者及解锁傀儡读取头部采样，调用共享伤害并提供实时血量。死亡后解锁傀儡，清理幸存使徒的当前符文和图标，并掉落道具。 指令者不受枪械击退，并按守护状态切换傀儡免推。指令者与傀儡复用普通受击封包判断。指令者与傀儡死亡独立推进，击杀归给在线射手。 在司令塔出现、傀儡落地及司令塔死亡时同步真实无敌和枪械抗推。 | 司令塔与傀儡标记为管理员清怪目标；清理顺序会在控制者死亡解锁后再次扫描存活目标。 |
-| `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeChase.java` | 按门状态和原节点顺序选路。每拍计算房间、追逐速度、火焰领域、碰门和原版相对位移。两条分支在终点房间中央汇合，与碰关闭方块大门共用斩杀。每拍检查 12 格灼热领域，两只追逐实体共用命中减速。 |
+| `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeChase.java` | 按门状态和原节点顺序选路；每拍计算房间、追逐速度、火焰领域、碰门和原版相对位移。实际存活冒险参战者不超过 1 人时，仅把已开放的中转出口与下一房合并为同一区域并沿用 0.3 blocks/s 基准；多人保持原加速判定。两条分支在终点房间中央汇合，与碰关闭方块大门共用斩杀；两只追逐实体共用命中减速。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeDoors.java` | 十二扇门的开关模板、世界时间到期、碰撞、原爆炸粒子和带最小音量的开门声音。同拍到期时按排队顺序派发。 整局复位使用原模板恢复全部十二扇门。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeLayout.java` | 读取核心门、终端、路径节点和障碍坐标。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeReturnPortals.java` | 红、紫门的碰撞框、20 帧粒子环、实时入场资格、通过 `MatchNotices` 发出噪点和虹膜遮幕，并播放返回提示音。 |
-| `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeRooms.java` | 房间范围、重叠判定和每实体支路历史。 |
+| `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeRooms.java` | 房间范围、重叠判定、每实体支路历史，以及按开放门状态计算的中转房／下一房合并和追逐加速策略。 |
+| `Mods/Zombies/pl/src/test/java/zb/pl/map/firelord/escape/EscapeRoomsTest.java` | 覆盖两组中转出口的开闭门判定、仅一名存活冒险者时的合并、多人不合并，以及空房和无关房间沿用原加速。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeShooters.java` | 23 个固定发射点和各自 50 生命，使用原四件出生缩放和 40 帧姿势。处理射线提前量、判碰、受击与击破的粒子顺序、一次性清除模型。敌人枪击、爆头与击杀计数排除机关；枪械命中声由 `GunModule` 公共命中分派播放，本目标不另行补播。 通过 `ActorVisibility` 维持所管隐身主体的状态。 | 发射器目标加入管理员清怪标记，死亡时仍由原入口清理模型。 |
 | `Mods/Zombies/pl/src/test/java/zb/pl/map/firelord/escape/EscapeShootersTest.java` | 覆盖提前量分档、距离上限、水平速度千分位和每轴上限。 |
 | `Mods/Zombies/pl/src/main/java/zb/pl/map/firelord/escape/EscapeTerrain.java` | 塌陷板、熔岩柱、弹射与黏液。按先扣血后复查参战状态的顺序更新熔岩柱升力，清理倒地玩家的柱效果并保留风扇的高等级漂浮。管理原地物粒子、按标记中心计算的塌陷板感应区、声画坐标和复原。 整局复位恢复全部 21 组塌陷板及支撑。 |

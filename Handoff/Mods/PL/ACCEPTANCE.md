@@ -2,6 +2,16 @@
 
 本文保留原地图 31 项和历次追加要求；先看最近一次的交付验收，历史通过项不自动计入当前包。当局结果、正式房结算以及追加的客户端专项分别记在表内。每项证据注明对应构建、玩法入口和测试所用的辅助操作。
 
+## 2026-12-10 R40 P5 停火与中转房单人追逐修正
+
+**当前交付：** [GitHub Release](https://github.com/Safolour/ZB_PLUGIN_SERVER/releases/tag/pl-standalone-2026.12.10) · `Server/PL/PL-standalone.zip`，29,883,637 字节，SHA-256 `A430EDB22126BB591930780DC305296DB44CB477750706367070BD064B603F95`。Minecraft Java 1.21.8 单服模板不变，包含更新后的玩法 JAR 与按现有资源源生成的 `resources.zip`。
+
+| 专项 | 验证结果与范围 |
+| --- | --- |
+| R40 P5 中和恶魂 | 进入 `ESCAPE` 阶段即清除蓄力和所有在途闪光弹，并阻止后续发射；恶魂仍可作为追逐实体受击、减速和造成灼热领域伤害。P2、P3 与巡逻发射路径保留。通过源码编译与构建校验；本轮未做无辅助多人客户端的 R40 P5 完整实战复验。 |
+| 中转房与下一房 | 以当前存活冒险参战者计数，倒地者不计；人数 ≤1 时，仅在 1a／1b 或 4a／4b 门实际开放后合并对应房间，沿用 0.3 blocks/s（20 TPS 下 0.015 格／tick）的单人基础速度。关门、非对应房及多人场景保留原判定。`EscapeRoomsTest` 覆盖出口映射、门状态、人数边界与旧加速策略。 |
+| 构建与资源 | `gradle --offline -p Mods/Zombies check packageStandalonePl` 通过；188 项 Java 测试（lib 18、大厅 7、PL 163），0 失败、0 跳过。资源包源无变化，因此未另行发布资源包；独立服 ZIP 按现有资源源打包。未声称逐条客户端渲染或实战验收。 |
+
 ## 2026-12-09 旧录像警告与独立服进服资源包
 
 **当前交付：** [GitHub Release](https://github.com/Safolour/ZB_PLUGIN_SERVER/releases/tag/pl-standalone-2026.12.09) · 本地 `Server/PL/PL-standalone.zip`，29,882,322 字节，SHA-256 `f296d3ec23c865e6bc6e053e61745a0f85b4d200a53351a8ea9df23418cb5444`。Java 21 启动 `server.jar`；Minecraft Java 1.21.8 直连时确认下载，不另开端口、不手装资源包。保留默认作弊、不计成绩、无限候场、上限 2114 人和普通权限 `/start`。原地图、游戏 JAR、属性配置与正版认证设置和上一包逐字节一致。本轮未停服，也未替换本机的运行服资源包。

@@ -92,7 +92,7 @@
 | R40 日蚀与太阳耀斑 | `FirelordEncounter.tickAssault()` → `FirelordEclipse.tickFighter()` 执行等候与蓄力，`FirelordTravel` 到场后调用 `land()`。三段站位按成功发球顺序循环。独立的 `tickEffects()` 推进光球、延时凋零和已落标陨石，`tickMeteorClocks()` 处理下一批的预警和投放。首次发球排程 `FirelordSunflare`，预热跨普通飞行推进。`PowerupModule.effects()` 注册 `FirelordEncounter.purified()` 接收净化。 |
 | R40 扫场与追踪陨石 | `FirelordNeutralization` 和 `FirelordLegion` 在第二、第四阶段调用 `NeutralizationMeteors.schedule()`。第三阶段由 `FirelordEclipse.tickEffects()` 按参战者当时位置调用 `target()`。共用坠落轨迹、护罩吸收、落点判定及立即伤害。 |
 | R40 战斗预警及重叠色屏 | `FirelordEclipse.land()`／`meteorWarning()`、`FirelordNeutralization.warn()` 和 `NeutralizationBomb.start()` → `FirelordVisuals.warning()`／`warningChime()` → `MatchNotices.directTitle()`。日蚀红屏单发标题，延后 12 拍施加凋零。扫场预警由 P2、P4 共用，逃亡标题仍从 `FirelordEscape.warn()` 发出。 |
-| R40 中和恶魂与两次投弹 | `FirelordNeutralization` 组装 `NeutralizationGhast`、`NeutralizationBolts` 和共用的 `NeutralizationBomb`。P2、P3、巡逻与 P5 追逐共用闪光子弹蓄力。载弹期间暂停新发射，飞行弹按独立时钟更新。`FirelordLegion` 通过同一炸弹入口发起第二次投放，`FirelordEncounter` 接收两次阶段结束信号。 |
+| R40 中和恶魂与两次投弹 | `FirelordNeutralization` 组装 `NeutralizationGhast`、`NeutralizationBolts` 和共用的 `NeutralizationBomb`。P2、P3 与巡逻共用闪光子弹蓄力；进入 R40 P5 撤离阶段时停止蓄力并清除在途弹，恶魂仍保留追逐实体职责。`FirelordLegion` 通过同一炸弹入口发起第二次投放，`FirelordEncounter` 接收两次阶段结束信号。 |
 | R40 灰烬使徒与庇护罩 | `FirelordNeutralization` → `AshApostle.land()`／`tick()`。使徒的蓄力、符文和射线由 `AshApostleLaser` 处理，死亡通过 `FirelordShelter.start()` 放置护罩。`FirelordShelter.tick()` 更新动画及敌人接触，普通伤害由 `MatchModule` 交给护罩。 |
 | R40 灵魂指令者 | `FirelordLegion` 调用 `SpiritCommander.spawnCommander()`／`spawnMinion()`。`FirelordEliteCues` 共用光链和解锁声画。指令者死亡时解锁现有傀儡并掉落道具。 |
 | R40 第四阶段援军 | 第二次护盾返台后 `FirelordEncounter` → `FirelordLegion.start()`。`FirelordReinforcements` 播放轨迹与落地声画，`LegionSouls` 推进信徒死亡后的飞行，同批灵魂加入清场条件。第三批清场或到期后交给 `NeutralizationBomb`。 |
@@ -100,7 +100,7 @@
 | R40 下界军团召唤 | `FirelordLegion.beginWave()` 复用 `FirelordReinforcements` 的轨迹、落点和生成回调。三波按每拍 1.5 帧发粒子并在末帧落地。 |
 | R40 P5 可破坏发射器 | `FirelordEscape` → `EscapeShooters`。登记 50 生命的命中体和四块模型，枪击或小刀可击破。 |
 | R40 核心拉杆、终端和门 | `PortalLabRuntime` 的方块和实体交互 → `RoundModule.useBlock()`／`use()` → `FirelordEncounter.use()`／`FirelordEscape`。实体交互只在普通右键执行，带命中位置的封包由 `FirelordEscape.ownsInteraction()` 识别。`TerminalDialog` 使用原版 `zb_pl:terminal` 点击事件，不走聊天命令；`CustomClickMixin` → `PortalLabRuntime.customClick()` → `MatchModule.terminalClick()` → `RoundModule`，由 `EscapeTerminals` 校验玩家、尝试编号和格号，每 tick 处理一个有效输入。离线经 `MatchModule.disconnected()` → `RoundModule.playerLeft()` 即时释放；门由 `EscapeDoors.queue()`／`tick()` 在第 100 拍按排队顺序开放。 |
-| R40 破门、追逐和场地机关 | `FirelordEscape.tick()` 推进破门。`EscapeChase` 按门选路、驱动恶魂，接触未完成倒数的方块大门或抵达终点房间中央时触发同一失利，`EscapeTerrain`、`EscapeShooters` 处理机关。火焰及熔岩柱共用 `CoreContactDamage`。`EscapeTerrain` 结算熔岩柱承伤后重新查询参战状态，当拍清理倒地玩家的柱效果。 |
+| R40 破门、追逐和场地机关 | `FirelordEscape.tick()` 推进破门。`EscapeChase` 按门选路、驱动恶魂，接触未完成倒数的方块大门或抵达终点房间中央时触发同一失利；`EscapeTerrain`、`EscapeShooters` 处理机关。实际未倒地冒险参战者不超过 1 人时，已开放的 1a/1b、4a/4b 中转出口及其下一房计作同一区域，并沿用 0.3 blocks/s 的慢速基准；多人时保留原分房加速规则。火焰及熔岩柱共用 `CoreContactDamage`。`EscapeTerrain` 结算熔岩柱承伤后重新查询参战状态，当拍清理倒地玩家的柱效果。 |
 | R40 撤离失利 | 拉杆到第 400 拍仍未启动，或恶魂碰到未完成的门、抵达终点时，`FirelordEscape.failed()` 经 `RoundModule.firelordEscapeFailed()` 交 `MatchModule` 按原统计处理参战者死亡和失利。 |
 | R40 原版客户端四路线回归 | 复用 `PL #12` 和 `escape-parity/run.py`，根据 `PL_QA_ZERO_DAMAGE=1` 加载常速测试保护。终端、方块门、原版走位和返回取证见[四路线复测](PARITY.md#r40-四条逃亡路线复测)。 |
 | R40 风扇、黏液和塌陷板 | `EscapeTerrain.tick()` 依照原脚底高度和体积触发升力；派发 24 帧风扇和 36 帧黏液动画，并使用原标记的方块中心计算塌陷板感应区以及碎屑、闪光和声音坐标。原未指定粒子档的机关提示对附近客户端照常发出。 |
